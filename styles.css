@@ -85,6 +85,7 @@ button, input[type="search"] { font: inherit; }
 .badge.digital { color: var(--digital); border-color: var(--digital); }
 .badge.bluray { color: var(--bluray); border-color: var(--bluray); }
 .badge.hot { color: var(--accent); border-color: var(--accent); }
+.badge.countdown { color: var(--accent); border-color: var(--accent); font-weight: 700; }
 .credits { color: var(--muted); font-size: 13px; margin: 4px 0; }
 .synopsis { margin: 6px 0; color: #c9cedb; font-size: 14px; }
 .source { font-size: 13px; }

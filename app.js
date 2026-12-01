@@ -10,15 +10,54 @@ const MONTH_LABEL = {
 };
 const WEEKDAY = ['周日', '周一', '周二', '周三', '周四', '周五', '周六'];
 
-const state = { month: 'all', type: 'all', query: '', starOnly: false };
+const state = { month: 'all', type: 'all', platform: 'all', query: '', starOnly: false };
 let releases = [];
 let starred = new Set(JSON.parse(localStorage.getItem('streaming-board-stars') || '[]'));
 
 const $ = (sel) => document.querySelector(sel);
 const monthRow = $('#monthRow');
 const typeRow = $('#typeRow');
+const platformRow = $('#platformRow');
 const timeline = $('#timeline');
 const emptyState = $('#emptyState');
+
+// 从 platform 文本里归纳出片商（数字版商店、蓝光碟片等归为“其他”）
+function vendorsOf(r) {
+  const p = r.platform || '';
+  const found = [];
+  if (p.includes('Netflix')) found.push('Netflix');
+  if (p.includes('Prime Video')) found.push('Prime Video');
+  if (p.includes('Disney+')) found.push('Disney+');
+  if (p.includes('Hulu')) found.push('Hulu');
+  if (p.includes('HBO Max')) found.push('HBO Max');
+  if (p.includes('Apple TV+')) found.push('Apple TV+');
+  else if (p.includes('Apple TV')) found.push('Apple TV');
+  if (p.includes('Paramount+')) found.push('Paramount+');
+  if (p.includes('Peacock')) found.push('Peacock');
+  if (p.includes('AMC+')) found.push('AMC+');
+  if (p.includes('Starz')) found.push('Starz');
+  if (p.includes('MGM+')) found.push('MGM+');
+  if (p.includes('Shudder')) found.push('Shudder');
+  if (p.includes('Sundance Now')) found.push('Sundance Now');
+  return found.length ? found : ['其他'];
+}
+
+const VENDOR_ORDER = ['Netflix', 'Prime Video', 'Disney+', 'Hulu', 'HBO Max', 'Apple TV+', 'Apple TV', 'Paramount+', 'Peacock', 'AMC+', 'Starz', 'MGM+', 'Shudder', 'Sundance Now', '其他'];
+
+function daysUntil(iso) {
+  const [y, m, d] = iso.split('-').map(Number);
+  const target = new Date(y, m - 1, d);
+  const now = new Date();
+  now.setHours(0, 0, 0, 0);
+  return Math.round((target - now) / 86400000);
+}
+
+function countdownText(iso) {
+  const n = daysUntil(iso);
+  if (n > 0) return `还有 ${n} 天上线`;
+  if (n === 0) return '今天上线';
+  return `已上线 ${-n} 天`;
+}
 
 function fmtDate(iso) {
   const [y, m, d] = iso.split('-').map(Number);
@@ -42,6 +81,7 @@ function chip(label, active, onClick, role) {
 function renderControls() {
   monthRow.innerHTML = '';
   typeRow.innerHTML = '';
+  platformRow.innerHTML = '';
   const months = [...new Set(releases.map((r) => r.premiere_date.slice(0, 7)))].sort();
   monthRow.appendChild(chip('全部月份', state.month === 'all', () => { state.month = 'all'; render(); }, 'tab'));
   months.forEach((m) => {
@@ -51,6 +91,12 @@ function renderControls() {
   TYPE_ORDER.forEach((t) => {
     typeRow.appendChild(chip(TYPE_LABEL[t], state.type === t, () => { state.type = t; render(); }, 'tab'));
   });
+  const present = new Set();
+  releases.forEach((r) => vendorsOf(r).forEach((v) => present.add(v)));
+  platformRow.appendChild(chip('全部片商', state.platform === 'all', () => { state.platform = 'all'; render(); }, 'tab'));
+  VENDOR_ORDER.filter((v) => present.has(v)).forEach((v) => {
+    platformRow.appendChild(chip(v, state.platform === v, () => { state.platform = v; render(); }, 'tab'));
+  });
 }
 
 function filtered() {
@@ -58,6 +104,7 @@ function filtered() {
   return releases.filter((r) => {
     if (state.month !== 'all' && !r.premiere_date.startsWith(state.month)) return false;
     if (state.type !== 'all' && r.release_type !== state.type) return false;
+    if (state.platform !== 'all' && !vendorsOf(r).includes(state.platform)) return false;
     if (state.starOnly && !starred.has(String(r.id))) return false;
     if (q) {
       const hay = [r.title, r.title_original, r.credits, r.synopsis, r.platform].filter(Boolean).join(' ').toLowerCase();
@@ -120,6 +167,12 @@ function card(r) {
     hot.className = 'badge hot';
     hot.textContent = '★ 推荐';
     badges.appendChild(hot);
+  }
+  if (state.starOnly) {
+    const cd = document.createElement('span');
+    cd.className = 'badge countdown';
+    cd.textContent = countdownText(r.premiere_date);
+    badges.appendChild(cd);
   }
   const kind = document.createElement('span');
   kind.className = 'badge';
