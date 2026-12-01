@@ -1,16 +1,25 @@
-// 流媒体片单 · 静态版
-// 数据来自 releases.json（由原看板导出，214 条，更新于 2026-12-01）。
+// 流媒体片单 · 静态版（与空间看板同款浅色界面）
+// 数据来自 releases.json（由原看板导出，214 条）；海报来自 Wikipedia；
 // 收藏存在浏览器 localStorage 里，不会上传到任何地方。
 
 const TYPE_LABEL = { streaming: '流媒体', digital: '数字版', bluray: '蓝光' };
 const TYPE_ORDER = ['streaming', 'digital', 'bluray'];
+const KIND_LABEL = { movie: '电影', series: '剧集' };
 const MONTH_LABEL = {
   '2026-10': '2026年10月', '2026-11': '2026年11月', '2026-12': '2026年12月',
   '2027-01': '2027年1月', '2027-02': '2027年2月',
 };
 const WEEKDAY = ['周日', '周一', '周二', '周三', '周四', '周五', '周六'];
+const VENDOR_ORDER = ['Netflix', 'Prime Video', 'Disney+', 'Hulu', 'HBO Max', 'Apple TV+', 'Apple TV', 'Paramount+', 'Peacock', 'AMC+', 'Starz', 'MGM+', 'Shudder', 'Sundance Now', '其他'];
+const VENDOR_COLOR = {
+  'Netflix': '#e50914', 'Prime Video': '#00a8e1', 'Disney+': '#113ccf',
+  'Hulu': '#1ce783', 'HBO Max': '#8b5cf6', 'Apple TV+': '#6b7280', 'Apple TV': '#6b7280',
+  'Paramount+': '#0064ff', 'Peacock': '#0099ff', 'AMC+': '#7c3aed',
+  'Starz': '#111827', 'MGM+': '#b45309', 'Shudder': '#dc2626',
+  'Sundance Now': '#0d9488', '其他': '#9ca3af',
+};
 
-const state = { month: 'all', type: 'all', platform: 'all', query: '', starOnly: false };
+const state = { month: 'all', type: 'all', platform: 'all', kind: 'all', query: '', starOnly: false };
 let releases = [];
 let starred = new Set(JSON.parse(localStorage.getItem('streaming-board-stars') || '[]'));
 
@@ -18,10 +27,12 @@ const $ = (sel) => document.querySelector(sel);
 const monthRow = $('#monthRow');
 const typeRow = $('#typeRow');
 const platformRow = $('#platformRow');
+const kindRow = $('#kindRow');
 const timeline = $('#timeline');
+const highlightsSec = $('#highlights');
+const highlightGrid = $('#highlightGrid');
 const emptyState = $('#emptyState');
 
-// 从 platform 文本里归纳出片商（数字版商店、蓝光碟片等归为“其他”）
 function vendorsOf(r) {
   const p = r.platform || '';
   const found = [];
@@ -42,21 +53,8 @@ function vendorsOf(r) {
   return found.length ? found : ['其他'];
 }
 
-const VENDOR_ORDER = ['Netflix', 'Prime Video', 'Disney+', 'Hulu', 'HBO Max', 'Apple TV+', 'Apple TV', 'Paramount+', 'Peacock', 'AMC+', 'Starz', 'MGM+', 'Shudder', 'Sundance Now', '其他'];
-
-function daysUntil(iso) {
-  const [y, m, d] = iso.split('-').map(Number);
-  const target = new Date(y, m - 1, d);
-  const now = new Date();
-  now.setHours(0, 0, 0, 0);
-  return Math.round((target - now) / 86400000);
-}
-
-function countdownText(iso) {
-  const n = daysUntil(iso);
-  if (n > 0) return `还有 ${n} 天上线`;
-  if (n === 0) return '今天上线';
-  return `已上线 ${-n} 天`;
+function platformColor(r) {
+  return VENDOR_COLOR[vendorsOf(r)[0]] || '#9ca3af';
 }
 
 function fmtDate(iso) {
@@ -68,12 +66,41 @@ function weekdayOf(iso) {
   return WEEKDAY[new Date(iso + 'T12:00:00').getDay()];
 }
 
-function chip(label, active, onClick, role) {
+function daysUntil(iso) {
+  const [y, m, d] = iso.split('-').map(Number);
+  const target = new Date(y, m - 1, d);
+  const now = new Date();
+  now.setHours(0, 0, 0, 0);
+  return Math.round((target - now) / 86400000);
+}
+
+// 想看列表里的倒计时文案
+function countdownText(iso) {
+  const n = daysUntil(iso);
+  if (n > 0) return { text: `还有 ${n} 天上线`, cls: 'soon' };
+  if (n === 0) return { text: '今天上线', cls: 'today' };
+  return { text: `已上线 ${-n} 天`, cls: 'past' };
+}
+
+// 最值得期待卡片上的“X 天后”
+function highlightCountdown(iso) {
+  const n = daysUntil(iso);
+  if (n > 0) return { text: `${n} 天后`, cls: 'soon' };
+  if (n === 0) return { text: '今天上线', cls: 'today' };
+  return { text: `已上线 ${-n} 天`, cls: 'past' };
+}
+
+function chip(label, active, onClick, dotColor) {
   const b = document.createElement('button');
   b.type = 'button';
   b.className = 'chip-btn' + (active ? ' active' : '');
-  b.textContent = label;
-  if (role) b.setAttribute('role', role);
+  if (dotColor) {
+    const dot = document.createElement('span');
+    dot.className = 'dot';
+    dot.style.background = dotColor;
+    b.appendChild(dot);
+  }
+  b.appendChild(document.createTextNode(label));
   b.addEventListener('click', onClick);
   return b;
 }
@@ -82,21 +109,26 @@ function renderControls() {
   monthRow.innerHTML = '';
   typeRow.innerHTML = '';
   platformRow.innerHTML = '';
+  kindRow.innerHTML = '';
   const months = [...new Set(releases.map((r) => r.premiere_date.slice(0, 7)))].sort();
-  monthRow.appendChild(chip('全部月份', state.month === 'all', () => { state.month = 'all'; render(); }, 'tab'));
+  monthRow.appendChild(chip('全部月份', state.month === 'all', () => { state.month = 'all'; render(); }));
   months.forEach((m) => {
-    monthRow.appendChild(chip(MONTH_LABEL[m] || m, state.month === m, () => { state.month = m; render(); }, 'tab'));
+    monthRow.appendChild(chip(MONTH_LABEL[m] || m, state.month === m, () => { state.month = m; render(); }));
   });
-  typeRow.appendChild(chip('全部类型', state.type === 'all', () => { state.type = 'all'; render(); }, 'tab'));
+  typeRow.appendChild(chip('全部', state.type === 'all', () => { state.type = 'all'; render(); }));
   TYPE_ORDER.forEach((t) => {
-    typeRow.appendChild(chip(TYPE_LABEL[t], state.type === t, () => { state.type = t; render(); }, 'tab'));
+    typeRow.appendChild(chip(TYPE_LABEL[t], state.type === t, () => { state.type = t; render(); }));
   });
   const present = new Set();
   releases.forEach((r) => vendorsOf(r).forEach((v) => present.add(v)));
-  platformRow.appendChild(chip('全部片商', state.platform === 'all', () => { state.platform = 'all'; render(); }, 'tab'));
+  platformRow.appendChild(chip('全部', state.platform === 'all', () => { state.platform = 'all'; render(); }));
   VENDOR_ORDER.filter((v) => present.has(v)).forEach((v) => {
-    platformRow.appendChild(chip(v, state.platform === v, () => { state.platform = v; render(); }, 'tab'));
+    platformRow.appendChild(chip(v, state.platform === v, () => { state.platform = v; render(); }, VENDOR_COLOR[v]));
   });
+  kindRow.appendChild(chip('全部', state.kind === 'all' && !state.starOnly, () => { state.kind = 'all'; state.starOnly = false; render(); }));
+  kindRow.appendChild(chip('电影', state.kind === 'movie' && !state.starOnly, () => { state.kind = 'movie'; state.starOnly = false; render(); }));
+  kindRow.appendChild(chip('剧集', state.kind === 'series' && !state.starOnly, () => { state.kind = 'series'; state.starOnly = false; render(); }));
+  kindRow.appendChild(chip('★ 我的想看', state.starOnly, () => { state.starOnly = !state.starOnly; render(); }));
 }
 
 function filtered() {
@@ -105,6 +137,7 @@ function filtered() {
     if (state.month !== 'all' && !r.premiere_date.startsWith(state.month)) return false;
     if (state.type !== 'all' && r.release_type !== state.type) return false;
     if (state.platform !== 'all' && !vendorsOf(r).includes(state.platform)) return false;
+    if (!state.starOnly && state.kind !== 'all' && r.kind !== state.kind) return false;
     if (state.starOnly && !starred.has(String(r.id))) return false;
     if (q) {
       const hay = [r.title, r.title_original, r.credits, r.synopsis, r.platform].filter(Boolean).join(' ').toLowerCase();
@@ -122,6 +155,17 @@ function render() {
   $('#statLine').textContent =
     `共 ${releases.length} 部 · 流媒体 ${counts.streaming || 0} · 数字版 ${counts.digital || 0} · 蓝光 ${counts.bluray || 0}`;
 
+  // 最值得期待：highlight 的片子（想看视图里不单独分区）
+  const hot = list.filter((r) => r.highlight);
+  if (!state.starOnly && hot.length) {
+    highlightsSec.hidden = false;
+    highlightGrid.innerHTML = '';
+    hot.forEach((r) => highlightGrid.appendChild(card(r, 'highlight')));
+  } else {
+    highlightsSec.hidden = true;
+    highlightGrid.innerHTML = '';
+  }
+
   timeline.innerHTML = '';
   emptyState.hidden = list.length > 0;
   if (!list.length) return;
@@ -134,16 +178,39 @@ function render() {
     const h = document.createElement('h2');
     h.innerHTML = `${fmtDate(date)} <span class="weekday">${weekdayOf(date)} · ${byDay[date].length} 部</span>`;
     day.appendChild(h);
-    byDay[date].forEach((r) => day.appendChild(card(r)));
+    const grid = document.createElement('div');
+    grid.className = 'grid';
+    byDay[date].forEach((r) => grid.appendChild(card(r, state.starOnly ? 'starred' : 'normal')));
+    day.appendChild(grid);
     timeline.appendChild(day);
   });
 }
 
-function card(r) {
+function card(r, mode) {
   const el = document.createElement('article');
-  el.className = 'card' + (r.highlight ? ' highlight' : '');
+  el.className = 'card';
+  el.style.borderTopColor = platformColor(r);
+
+  if (r.poster_url) {
+    const img = document.createElement('img');
+    img.className = 'poster';
+    img.src = r.poster_url;
+    img.alt = r.title + ' 海报';
+    img.loading = 'lazy';
+    img.onerror = () => { img.replaceWith(posterFallback(r)); };
+    el.appendChild(img);
+  } else {
+    el.appendChild(posterFallback(r));
+  }
+
   const body = document.createElement('div');
   body.className = 'card-body';
+
+  const kicker = document.createElement('p');
+  kicker.className = 'card-kicker';
+  kicker.style.color = platformColor(r);
+  kicker.textContent = `${vendorsOf(r)[0]} · ${KIND_LABEL[r.kind] || (r.kind === 'series' ? '剧集' : '电影')}`;
+  body.appendChild(kicker);
 
   const title = document.createElement('h3');
   title.className = 'card-title';
@@ -156,45 +223,36 @@ function card(r) {
   }
   body.appendChild(title);
 
-  const badges = document.createElement('div');
-  badges.className = 'badges';
-  const typeBadge = document.createElement('span');
-  typeBadge.className = 'badge ' + r.release_type;
-  typeBadge.textContent = TYPE_LABEL[r.release_type] || r.release_type;
-  badges.appendChild(typeBadge);
-  if (r.highlight) {
-    const hot = document.createElement('span');
-    hot.className = 'badge hot';
-    hot.textContent = '★ 推荐';
-    badges.appendChild(hot);
+  const date = document.createElement('p');
+  date.className = 'card-date';
+  date.textContent = `${fmtDate(r.premiere_date)} ${weekdayOf(r.premiere_date)}`;
+  const cd = mode === 'highlight' ? highlightCountdown(r.premiere_date)
+    : mode === 'starred' ? countdownText(r.premiere_date) : null;
+  if (cd) {
+    const s = document.createElement('span');
+    s.className = 'cd ' + cd.cls;
+    s.textContent = cd.text;
+    date.appendChild(s);
   }
-  if (state.starOnly) {
-    const cd = document.createElement('span');
-    cd.className = 'badge countdown';
-    cd.textContent = countdownText(r.premiere_date);
-    badges.appendChild(cd);
-  }
-  const kind = document.createElement('span');
-  kind.className = 'badge';
-  kind.textContent = r.kind === 'series' ? '剧集' : '电影';
-  badges.appendChild(kind);
-  const plat = document.createElement('span');
-  plat.className = 'badge';
-  plat.textContent = r.platform;
-  badges.appendChild(plat);
-  body.appendChild(badges);
+  body.appendChild(date);
 
-  if (r.credits) {
-    const c = document.createElement('p');
-    c.className = 'credits';
-    c.textContent = r.credits;
-    body.appendChild(c);
+  if (r.rating) {
+    const rt = document.createElement('p');
+    rt.className = 'rating';
+    rt.textContent = `★ ${r.rating}${r.rating_source ? ' · ' + r.rating_source : ''}`;
+    body.appendChild(rt);
   }
   if (r.synopsis) {
     const s = document.createElement('p');
     s.className = 'synopsis';
     s.textContent = r.synopsis;
     body.appendChild(s);
+  }
+  if (r.credits) {
+    const c = document.createElement('p');
+    c.className = 'credits';
+    c.textContent = r.credits;
+    body.appendChild(c);
   }
   if (r.source_name) {
     const src = document.createElement('p');
@@ -231,6 +289,13 @@ function card(r) {
   return el;
 }
 
+function posterFallback(r) {
+  const d = document.createElement('div');
+  d.className = 'poster-fallback';
+  d.textContent = (r.title || '?').trim().charAt(0);
+  return d;
+}
+
 async function load() {
   try {
     const res = await fetch('releases.json');
@@ -243,7 +308,6 @@ async function load() {
 }
 
 $('#search').addEventListener('input', (e) => { state.query = e.target.value; render(); });
-$('#starOnly').addEventListener('change', (e) => { state.starOnly = e.target.checked; render(); });
 $('#refreshBtn').addEventListener('click', load);
 
 load();

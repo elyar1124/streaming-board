@@ -3,15 +3,14 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>流媒体片单 · Streaming Board</title>
+<title>流媒体片单</title>
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 <header class="topbar">
-  <div class="wrap">
-    <h1>流媒体片单</h1>
-    <p class="sub">流媒体首映 · 数字版购买/租赁 · 蓝光发行 &nbsp;·&nbsp; <span id="statLine">加载中…</span></p>
-    <p class="updated">数据更新于 <span id="updatedAt">2026-12-01</span> · 日期为北美上线时间，仅供参考</p>
+  <div class="wrap topbar-inner">
+    <p class="updated">片单更新于 <span id="updatedAt">2026-12-01</span> · 日期为美国上线时间 · <span id="statLine">加载中…</span></p>
+    <button id="refreshBtn" type="button" title="重新读取本地数据">更新片单</button>
   </div>
 </header>
 
@@ -20,20 +19,22 @@
     <div class="row" id="monthRow" role="tablist" aria-label="月份切换"></div>
     <div class="row" id="typeRow" role="tablist" aria-label="类型筛选"></div>
     <div class="row" id="platformRow" role="tablist" aria-label="片商筛选"></div>
+    <div class="row" id="kindRow" role="tablist" aria-label="电影剧集筛选"></div>
     <div class="row tools">
       <input id="search" type="search" placeholder="搜索片名、演员、导演…" aria-label="搜索">
-      <label class="star-only"><input id="starOnly" type="checkbox"> 只看收藏</label>
-      <button id="refreshBtn" type="button" title="重新读取本地数据">↻ 重新加载</button>
     </div>
   </section>
 
   <p id="emptyState" class="empty" hidden>没有符合条件的片目，换个筛选试试。</p>
+  <section id="highlights" aria-label="最值得期待" hidden>
+    <h2 class="section-title">最值得期待</h2>
+    <div class="grid" id="highlightGrid"></div>
+  </section>
   <section id="timeline" aria-live="polite"></section>
 </main>
 
 <footer class="wrap foot">
-  <p>片单数据见 <code>releases.json</code>，每条附来源链接。更新数据：编辑该文件（或从原看板重新导出），提交后 GitHub Pages 自动更新。</p>
-  <p>部署：开启仓库 Settings → Pages → Branch 选择 main 即可在线访问；也可以在任意电脑上用 <code>python3 -m http.server</code> 在本目录启动后打开。</p>
+  <p>片单数据见 <code>releases.json</code>，每条附来源链接。海报来自 Wikipedia，评分暂未接入。更新数据：编辑该文件（或从原看板重新导出），提交后 GitHub Pages 自动更新。</p>
 </footer>
 
 <script src="app.js"></script>
