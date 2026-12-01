@@ -3,6 +3,8 @@
 // 收藏存在浏览器 localStorage 里，不会上传到任何地方。
 
 const TYPE_LABEL = { streaming: '流媒体', digital: '数字版', bluray: '蓝光' };
+const TYPE_BADGE_LABEL = { streaming: '流媒体', digital: '数字版 · 购买/租赁', bluray: '蓝光发行' };
+const TYPE_BADGE_COLOR = { streaming: '#16a34a', digital: '#16a34a', bluray: '#2563eb' };
 const TYPE_ORDER = ['streaming', 'digital', 'bluray'];
 const KIND_LABEL = { movie: '电影', series: '剧集' };
 const MONTH_LABEL = {
@@ -206,11 +208,27 @@ function card(r, mode) {
   const body = document.createElement('div');
   body.className = 'card-body';
 
-  const kicker = document.createElement('p');
-  kicker.className = 'card-kicker';
-  kicker.style.color = platformColor(r);
-  kicker.textContent = `${vendorsOf(r)[0]} · ${KIND_LABEL[r.kind] || (r.kind === 'series' ? '剧集' : '电影')}`;
-  body.appendChild(kicker);
+  // 三枚标注：类型（实底）/ 片商（描边）/ 种类（灰底），与空间看板一致
+  const badges = document.createElement('div');
+  badges.className = 'badges';
+  const typeBadge = document.createElement('span');
+  typeBadge.className = 'badge badge-type';
+  typeBadge.style.background = TYPE_BADGE_COLOR[r.release_type] || '#16a34a';
+  typeBadge.textContent = TYPE_BADGE_LABEL[r.release_type] || '流媒体';
+  badges.appendChild(typeBadge);
+  const platBadge = document.createElement('span');
+  platBadge.className = 'badge badge-platform';
+  const vs = vendorsOf(r);
+  const pc = (vs.length === 1 && vs[0] !== '其他') ? platformColor(r) : (TYPE_BADGE_COLOR[r.release_type] || '#16a34a');
+  platBadge.style.color = pc;
+  platBadge.style.borderColor = pc;
+  platBadge.textContent = r.platform || vs[0];
+  badges.appendChild(platBadge);
+  const kindBadge = document.createElement('span');
+  kindBadge.className = 'badge badge-kind';
+  kindBadge.textContent = KIND_LABEL[r.kind] || (r.kind === 'series' ? '剧集' : '电影');
+  badges.appendChild(kindBadge);
+  body.appendChild(badges);
 
   const title = document.createElement('h3');
   title.className = 'card-title';

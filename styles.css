@@ -105,7 +105,11 @@ body {
   font-weight: 700;
 }
 .card-body { flex: 1; min-width: 0; }
-.card-kicker { font-size: 14px; font-weight: 700; margin: 0 0 10px; padding-right: 28px; }
+.badges { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 10px; padding-right: 28px; }
+.badge { display: inline-flex; align-items: center; padding: 3px 10px; border-radius: 999px; font-size: 13px; font-weight: 700; line-height: 1.5; white-space: nowrap; }
+.badge-type { color: #fff; }
+.badge-platform { background: transparent; border: 1.5px solid currentColor; }
+.badge-kind { background: #e5e7eb; color: #4b5563; }
 .card-title {
   font-family: "Songti SC", "Noto Serif CJK SC", "STSong", serif;
   font-size: 23px;
