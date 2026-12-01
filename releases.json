@@ -12,8 +12,11 @@
     "source_name": "EntertainmentNow",
     "source_url": "https://entertainmentnow.com/what-to-watch-now/new-tv-premieres-october-26-november-1-2026-weekly-schedule/",
     "highlight": false,
-    "poster_url": "https://upload.wikimedia.org/wikipedia/en/a/a1/The-One-About-Matthew-Perry-poster.jpg",
-    "poster_source": "wikipedia"
+    "poster_url": "https://image.tmdb.org/t/p/w500/zDSjGvywwyWUqnMIpYYwFDyA7Az.jpg",
+    "poster_source": "tmdb",
+    "rating": 7.3,
+    "rating_count": 28,
+    "rating_source": "TMDB"
   },
   {
     "id": 129,
@@ -28,8 +31,11 @@
     "source_name": "ComingSoon",
     "source_url": "https://www.comingsoon.net/movies/news/2212417-margaret-qualley-the-dog-stars-digital-release-date",
     "highlight": false,
-    "poster_url": "https://upload.wikimedia.org/wikipedia/en/a/a1/The_Dog_Stars.jpg",
-    "poster_source": "wikipedia"
+    "poster_url": "https://image.tmdb.org/t/p/w500/5O616X9vmRzQdB68PHzBewPittd.jpg",
+    "poster_source": "tmdb",
+    "rating": 7.2,
+    "rating_count": 1097,
+    "rating_source": "TMDB"
   },
   {
     "id": 131,
@@ -44,8 +50,8 @@
     "source_name": "Anime News Network",
     "source_url": "https://www.animenewsnetwork.com/press-release/2026-10-27/gkids-presents-cocoon-one-summer-of-girlhood/.243256",
     "highlight": false,
-    "poster_url": null,
-    "poster_source": null
+    "poster_url": "https://image.tmdb.org/t/p/w500/pTql9ek3bCdTkZTh2UvvXIy69qN.jpg",
+    "poster_source": "tmdb"
   },
   {
     "id": 130,
@@ -60,8 +66,11 @@
     "source_name": "ComingSoon",
     "source_url": "https://www.comingsoon.net/movies/news/2212426-forgotten-island-dave-franco-digital-release-date",
     "highlight": false,
-    "poster_url": "https://upload.wikimedia.org/wikipedia/en/6/65/Forgotten_Island_poster.jpeg",
-    "poster_source": "wikipedia"
+    "poster_url": "https://image.tmdb.org/t/p/w500/myd1K3gefdNAWFsGNRDdMeiK9Qg.jpg",
+    "poster_source": "tmdb",
+    "rating": 8.0,
+    "rating_count": 321,
+    "rating_source": "TMDB"
   },
   {
     "id": 128,
@@ -76,8 +85,11 @@
     "source_name": "JoBlo",
     "source_url": "https://www.joblo.com/verity-digital/amp/",
     "highlight": false,
-    "poster_url": "https://upload.wikimedia.org/wikipedia/en/6/60/Verity_poster.jpg",
-    "poster_source": "wikipedia"
+    "poster_url": "https://image.tmdb.org/t/p/w500/rmaNMA1seHqpjtnYKzyynFAr1g8.jpg",
+    "poster_source": "tmdb",
+    "rating": 7.0,
+    "rating_count": 809,
+    "rating_source": "TMDB"
   },
   {
     "id": 132,
@@ -92,8 +104,8 @@
     "source_name": "Collider",
     "source_url": "https://collider.com/vampire-carnival-sneak-peek-jason-isaacs-vod-release-date/",
     "highlight": false,
-    "poster_url": "https://upload.wikimedia.org/wikipedia/en/d/da/Vampire_Carnival_%282026%29_poster.jpg",
-    "poster_source": "wikipedia"
+    "poster_url": "https://image.tmdb.org/t/p/w500/ihxByv2GHUxz7g82mhVlYp9pCj3.jpg",
+    "poster_source": "tmdb"
   },
   {
     "id": 104,
@@ -108,8 +120,11 @@
     "source_name": "EntertainmentNow",
     "source_url": "https://entertainmentnow.com/what-to-watch-now/new-tv-premieres-october-26-november-1-2026-weekly-schedule/",
     "highlight": false,
-    "poster_url": "https://upload.wikimedia.org/wikipedia/commons/2/27/Nocturne_Op._15_No._3.png",
-    "poster_source": "wikipedia"
+    "poster_url": "https://image.tmdb.org/t/p/w500/nyvXVcPnHEwVmqCdzjjCsu1jqhm.jpg",
+    "poster_source": "tmdb",
+    "rating": 7.6,
+    "rating_count": 73,
+    "rating_source": "TMDB"
   },
   {
     "id": 105,
@@ -124,8 +139,11 @@
     "source_name": "TV Guide",
     "source_url": "https://www.tvguide.com/news/new-on-max-hbo-november-2026/",
     "highlight": false,
-    "poster_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/The_Breakers_Newport.jpg/330px-The_Breakers_Newport.jpg",
-    "poster_source": "wikipedia"
+    "poster_url": "https://image.tmdb.org/t/p/w500/tdsuFe0JVLqjxfptElRA9YFJcUE.jpg",
+    "poster_source": "tmdb",
+    "rating": 7.7,
+    "rating_count": 308,
+    "rating_source": "TMDB"
   },
   {
     "id": 208,
@@ -140,8 +158,8 @@
     "source_name": "When To Stream",
     "source_url": "https://whentostream.com/when-to-streams-november-2026-preview/",
     "highlight": false,
-    "poster_url": "https://upload.wikimedia.org/wikipedia/en/0/04/April_X_poster.jpg",
-    "poster_source": "wikipedia"
+    "poster_url": "https://image.tmdb.org/t/p/w500/Aqth7r2pr79YPYj6WPGDs23F4Wb.jpg",
+    "poster_source": "tmdb"
   },
   {
     "id": 209,
@@ -156,8 +174,11 @@
     "source_name": "When To Stream",
     "source_url": "https://whentostream.com/when-to-streams-november-2026-preview/",
     "highlight": false,
-    "poster_url": "https://upload.wikimedia.org/wikipedia/en/a/a3/Your_Mother_Your_Mother_Your_Mother_poster.jpg",
-    "poster_source": "wikipedia"
+    "poster_url": "https://image.tmdb.org/t/p/w500/58g3PjU11nBszOWc836lC8t2Mzi.jpg",
+    "poster_source": "tmdb",
+    "rating": 6.5,
+    "rating_count": 106,
+    "rating_source": "TMDB"
   },
   {
     "id": 136,
@@ -172,8 +193,11 @@
     "source_name": "Movie Insider / When To Stream",
     "source_url": "https://www.movieinsider.com/movies/november/2026/3",
     "highlight": false,
-    "poster_url": "https://upload.wikimedia.org/wikipedia/en/e/eb/Bad_Apples_film_poster.jpg",
-    "poster_source": "wikipedia"
+    "poster_url": "https://image.tmdb.org/t/p/w500/pcPLnxCThCIo9JFQIMFX4kAE5Yz.jpg",
+    "poster_source": "tmdb",
+    "rating": 7.0,
+    "rating_count": 192,
+    "rating_source": "TMDB"
   },
   {
     "id": 134,
@@ -188,8 +212,11 @@
     "source_name": "BroadwayWorld / When To Stream",
     "source_url": "https://www.broadwayworld.com/bwwtv/article/John-Wilsons-THE-HISTORY-OF-CONCRETE-Arrives-on-Digital-Platforms-20261103",
     "highlight": false,
-    "poster_url": "https://upload.wikimedia.org/wikipedia/en/8/89/The_History_of_Concrete_poster.jpg",
-    "poster_source": "wikipedia"
+    "poster_url": "https://image.tmdb.org/t/p/w500/2GWR1g1VdUNnNpLh6XfAQ6LVfyd.jpg",
+    "poster_source": "tmdb",
+    "rating": 6.7,
+    "rating_count": 27,
+    "rating_source": "TMDB"
   },
   {
     "id": 137,
@@ -204,8 +231,11 @@
     "source_name": "SlashFilm",
     "source_url": "https://www.slashfilm.com/2304093/how-watch-sense-and-sensibility-2026-movie-home/",
     "highlight": false,
-    "poster_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/SenseAndSensibilityTitlePage.jpg/330px-SenseAndSensibilityTitlePage.jpg",
-    "poster_source": "wikipedia"
+    "poster_url": "https://image.tmdb.org/t/p/w500/czsyPHosFNbh4PPqXfqWu1aBXnA.jpg",
+    "poster_source": "tmdb",
+    "rating": 7.2,
+    "rating_count": 184,
+    "rating_source": "TMDB"
   },
   {
     "id": 135,
@@ -220,8 +250,11 @@
     "source_name": "Movie Insider / When To Stream",
     "source_url": "https://www.movieinsider.com/m23909/resident-evil",
     "highlight": false,
-    "poster_url": null,
-    "poster_source": null
+    "poster_url": "https://image.tmdb.org/t/p/w500/gAgWJhUSQWCgtKR8170nMkYlBda.jpg",
+    "poster_source": "tmdb",
+    "rating": 7.5,
+    "rating_count": 2698,
+    "rating_source": "TMDB"
   },
   {
     "id": 133,
@@ -236,8 +269,11 @@
     "source_name": "SlashFilm / When To Stream",
     "source_url": "https://www.slashfilm.com/2303931/how-watch-robert-pattinson-primetime-home/",
     "highlight": false,
-    "poster_url": null,
-    "poster_source": null
+    "poster_url": "https://image.tmdb.org/t/p/w500/lmrulvLbmaejTix1YaMxo1oGhH1.jpg",
+    "poster_source": "tmdb",
+    "rating": 6.7,
+    "rating_count": 524,
+    "rating_source": "TMDB"
   },
   {
     "id": 218,
@@ -252,8 +288,11 @@
     "source_name": "When To Stream",
     "source_url": "https://whentostream.com/when-to-streams-november-2026-preview/",
     "highlight": false,
-    "poster_url": null,
-    "poster_source": null
+    "poster_url": "https://image.tmdb.org/t/p/w500/zvsNAohDHRWcGvbPSD7r3WojpKb.jpg",
+    "poster_source": "tmdb",
+    "rating": 7.0,
+    "rating_count": 98,
+    "rating_source": "TMDB"
   },
   {
     "id": 106,
@@ -268,8 +307,11 @@
     "source_name": "Vital Thrills",
     "source_url": "https://www.vitalthrills.com/apple-tv-november-2026/",
     "highlight": false,
-    "poster_url": "https://upload.wikimedia.org/wikipedia/en/0/04/Stick_film.jpg",
-    "poster_source": "wikipedia"
+    "poster_url": "https://image.tmdb.org/t/p/w500/3zkHz1s4PpukMJRs3npzbGK10iV.jpg",
+    "poster_source": "tmdb",
+    "rating": 7.4,
+    "rating_count": 155,
+    "rating_source": "TMDB"
   },
   {
     "id": 219,
@@ -284,8 +326,11 @@
     "source_name": "When To Stream",
     "source_url": "https://whentostream.com/when-to-streams-november-2026-preview/",
     "highlight": false,
-    "poster_url": null,
-    "poster_source": null
+    "poster_url": "https://image.tmdb.org/t/p/w500/VVU42nqsEmUtFpH1d9MHj5BIpF.jpg",
+    "poster_source": "tmdb",
+    "rating": 6.2,
+    "rating_count": 72,
+    "rating_source": "TMDB"
   },
   {
     "id": 107,
@@ -300,8 +345,11 @@
     "source_name": "TV Guide",
     "source_url": "https://www.tvguide.com/news/new-netflix-shows-and-movies-november-2026/",
     "highlight": false,
-    "poster_url": "https://upload.wikimedia.org/wikipedia/en/c/c1/Black_Doves.jpg",
-    "poster_source": "wikipedia"
+    "poster_url": "https://image.tmdb.org/t/p/w500/srlsyEfIBz2MNWBndVc3opOaNGS.jpg",
+    "poster_source": "tmdb",
+    "rating": 7.1,
+    "rating_count": 512,
+    "rating_source": "TMDB"
   },
   {
     "id": 220,
@@ -316,8 +364,11 @@
     "source_name": "When To Stream",
     "source_url": "https://whentostream.com/when-to-streams-november-2026-preview/",
     "highlight": false,
-    "poster_url": "https://upload.wikimedia.org/wikipedia/en/f/f2/Carolina_Caroline_poster.jpg",
-    "poster_source": "wikipedia"
+    "poster_url": "https://image.tmdb.org/t/p/w500/9Jkylw7Y5NQyi7C8IwXLBvVSrH2.jpg",
+    "poster_source": "tmdb",
+    "rating": 6.7,
+    "rating_count": 117,
+    "rating_source": "TMDB"
   },
   {
     "id": 227,
@@ -332,8 +383,11 @@
     "source_name": "When To Stream",
     "source_url": "https://whentostream.com/when-to-streams-november-2026-preview/",
     "highlight": false,
-    "poster_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Naturalists_Library_-_Mammalia_-_Volume_III_-_The_Thibetian_Musk.jpg/330px-Naturalists_Library_-_Mammalia_-_Volume_III_-_The_Thibetian_Musk.jpg",
-    "poster_source": "wikipedia"
+    "poster_url": "https://image.tmdb.org/t/p/w500/kTOeFV92c3QHJ3bEkT660P7BcWN.jpg",
+    "poster_source": "tmdb",
+    "rating": 6.7,
+    "rating_count": 47,
+    "rating_source": "TMDB"
   },
   {
     "id": 221,
@@ -348,8 +402,11 @@
     "source_name": "When To Stream",
     "source_url": "https://whentostream.com/when-to-streams-november-2026-preview/",
     "highlight": false,
-    "poster_url": "https://upload.wikimedia.org/wikipedia/en/d/d7/The_Uprising_%282026_film%29_poster.jpg",
-    "poster_source": "wikipedia"
+    "poster_url": "https://image.tmdb.org/t/p/w500/7TUl15TOsIvndKlgMWTtLgtEzZP.jpg",
+    "poster_source": "tmdb",
+    "rating": 7.7,
+    "rating_count": 445,
+    "rating_source": "TMDB"
   },
   {
     "id": 108,
@@ -364,8 +421,11 @@
     "source_name": "When To Stream",
     "source_url": "https://whentostream.com/when-to-streams-november-2026-preview/",
     "highlight": false,
-    "poster_url": "https://upload.wikimedia.org/wikipedia/en/8/86/Possible_Love_film_poster.png",
-    "poster_source": "wikipedia"
+    "poster_url": "https://image.tmdb.org/t/p/w500/dLz9yHeLw4x4sD0WTSNi7HuK2ke.jpg",
+    "poster_source": "tmdb",
+    "rating": 7.2,
+    "rating_count": 110,
+    "rating_source": "TMDB"
   },
   {
     "id": 217,
@@ -380,8 +440,11 @@
     "source_name": "When To Stream",
     "source_url": "https://whentostream.com/when-to-streams-november-2026-preview/",
     "highlight": false,
-    "poster_url": "https://upload.wikimedia.org/wikipedia/en/7/7c/Misty_Green_poster.jpeg",
-    "poster_source": "wikipedia"
+    "poster_url": "https://image.tmdb.org/t/p/w500/dUFtfnSfUK5IUfC5XMlMEY36EAp.jpg",
+    "poster_source": "tmdb",
+    "rating": 7.0,
+    "rating_count": 12,
+    "rating_source": "TMDB"
   },
   {
     "id": 138,
@@ -396,8 +459,11 @@
     "source_name": "Media Play News / When To Stream",
     "source_url": "https://www.mediaplaynews.com/nov-10-2026-home-entertainment-slate/",
     "highlight": false,
-    "poster_url": "https://upload.wikimedia.org/wikipedia/en/d/d2/Other_Mommy_poster.jpg",
-    "poster_source": "wikipedia"
+    "poster_url": "https://image.tmdb.org/t/p/w500/fGRNCssTRrhYZxNzykGGCoMsAVq.jpg",
+    "poster_source": "tmdb",
+    "rating": 6.6,
+    "rating_count": 694,
+    "rating_source": "TMDB"
   },
   {
     "id": 109,
@@ -412,8 +478,11 @@
     "source_name": "TV Guide",
     "source_url": "https://www.tvguide.com/news/new-netflix-shows-and-movies-november-2026/",
     "highlight": false,
-    "poster_url": "https://upload.wikimedia.org/wikipedia/en/f/fe/Reminders_of_Him_poster.jpeg",
-    "poster_source": "wikipedia"
+    "poster_url": "https://image.tmdb.org/t/p/w500/7L6rceYgzQ0NeHD7PRDNrRoQ291.jpg",
+    "poster_source": "tmdb",
+    "rating": 7.7,
+    "rating_count": 475,
+    "rating_source": "TMDB"
   },
   {
     "id": 140,
@@ -428,8 +497,11 @@
     "source_name": "ComingSoon / When To Stream",
     "source_url": "https://www.comingsoon.net/movies/news/2220692-crawlers-digital-release-date-today",
     "highlight": false,
-    "poster_url": "https://upload.wikimedia.org/wikipedia/en/8/8a/Crawlers_film_poster.jpg",
-    "poster_source": "wikipedia"
+    "poster_url": "https://image.tmdb.org/t/p/w500/lNXeEpg4yLSRwXwOeR5lbPgwbqL.jpg",
+    "poster_source": "tmdb",
+    "rating": 6.1,
+    "rating_count": 68,
+    "rating_source": "TMDB"
   },
   {
     "id": 139,
@@ -444,8 +516,11 @@
     "source_name": "Media Play News / When To Stream",
     "source_url": "https://www.mediaplaynews.com/nov-10-2026-home-entertainment-slate/",
     "highlight": false,
-    "poster_url": "https://upload.wikimedia.org/wikipedia/en/4/49/Heart_of_the_Beast_film_poster.jpg",
-    "poster_source": "wikipedia"
+    "poster_url": "https://image.tmdb.org/t/p/w500/6sYemVUn79UPKz1ZsSG6kPU4RVy.jpg",
+    "poster_source": "tmdb",
+    "rating": 7.9,
+    "rating_count": 1349,
+    "rating_source": "TMDB"
   },
   {
     "id": 223,
@@ -460,8 +535,8 @@
     "source_name": "When To Stream",
     "source_url": "https://whentostream.com/when-to-streams-november-2026-preview/",
     "highlight": false,
-    "poster_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Richard_Avedon_2004.jpg/330px-Richard_Avedon_2004.jpg",
-    "poster_source": "wikipedia"
+    "poster_url": "https://image.tmdb.org/t/p/w500/ziyEHM0P1TgvhVXIqqguoMAD0TJ.jpg",
+    "poster_source": "tmdb"
   },
   {
     "id": 110,
@@ -476,8 +551,11 @@
     "source_name": "TV Guide",
     "source_url": "https://www.tvguide.com/news/new-on-amazon-prime-video-november-2026/",
     "highlight": false,
-    "poster_url": "https://thumb.wikimedia.org/wikipedia/en/thumb/1/1d/LOTR_The_Rings_of_Power_logo.jpg/330px-LOTR_The_Rings_of_Power_logo.jpg",
-    "poster_source": "wikipedia"
+    "poster_url": "https://image.tmdb.org/t/p/w500/bMXWXKM9ydUmMTNvDnYo9QtCBRt.jpg",
+    "poster_source": "tmdb",
+    "rating": 7.2,
+    "rating_count": 4176,
+    "rating_source": "TMDB"
   },
   {
     "id": 222,
@@ -492,8 +570,11 @@
     "source_name": "When To Stream",
     "source_url": "https://whentostream.com/when-to-streams-november-2026-preview/",
     "highlight": false,
-    "poster_url": "https://upload.wikimedia.org/wikipedia/en/a/ab/Paw_Patrol-_The_Dino_Movie_poster.jpg",
-    "poster_source": "wikipedia"
+    "poster_url": "https://image.tmdb.org/t/p/w500/cxXSF4aY5N2cOGwaga5OnpPFHzk.jpg",
+    "poster_source": "tmdb",
+    "rating": 8.2,
+    "rating_count": 210,
+    "rating_source": "TMDB"
   },
   {
     "id": 111,
@@ -508,8 +589,11 @@
     "source_name": "Peacock",
     "source_url": "https://www.f.peacocktv.com/blog/what-to-watch-new-on-peacock",
     "highlight": false,
-    "poster_url": "https://upload.wikimedia.org/wikipedia/en/d/df/The_Good_Daughter_title_card.jpg",
-    "poster_source": "wikipedia"
+    "poster_url": "https://image.tmdb.org/t/p/w500/qJPvyo9Pxz3MQndd3tKSocLz1Nt.jpg",
+    "poster_source": "tmdb",
+    "rating": 7.8,
+    "rating_count": 42,
+    "rating_source": "TMDB"
   },
   {
     "id": 112,
@@ -524,8 +608,11 @@
     "source_name": "Vital Thrills",
     "source_url": "https://www.vitalthrills.com/apple-tv-november-2026/",
     "highlight": false,
-    "poster_url": null,
-    "poster_source": null
+    "poster_url": "https://image.tmdb.org/t/p/w500/8q6BvFQuKM1Rud4E9NQDaMGy9EL.jpg",
+    "poster_source": "tmdb",
+    "rating": 6.3,
+    "rating_count": 46,
+    "rating_source": "TMDB"
   },
   {
     "id": 213,
@@ -540,8 +627,11 @@
     "source_name": "When To Stream",
     "source_url": "https://whentostream.com/when-to-streams-november-2026-preview/",
     "highlight": false,
-    "poster_url": "https://upload.wikimedia.org/wikipedia/en/f/f1/Heartland_poster.jpeg",
-    "poster_source": "wikipedia"
+    "poster_url": "https://image.tmdb.org/t/p/w500/azArOQaVxKa3367XJv2l4ewjsdB.jpg",
+    "poster_source": "tmdb",
+    "rating": 6.2,
+    "rating_count": 144,
+    "rating_source": "TMDB"
   },
   {
     "id": 113,
@@ -556,8 +646,11 @@
     "source_name": "Vital Thrills / When To Stream",
     "source_url": "https://www.vitalthrills.com/apple-tv-november-2026/",
     "highlight": false,
-    "poster_url": "https://upload.wikimedia.org/wikipedia/en/5/5a/Being_Heumann_poster.png",
-    "poster_source": "wikipedia"
+    "poster_url": "https://image.tmdb.org/t/p/w500/ouGH1PS0xjDyfTQOhppn7QzJqQZ.jpg",
+    "poster_source": "tmdb",
+    "rating": 6.8,
+    "rating_count": 44,
+    "rating_source": "TMDB"
   },
   {
     "id": 201,
@@ -588,8 +681,11 @@
     "source_name": "Decider / When To Stream",
     "source_url": "https://decider.com/2026/11/16/where-to-watch-the-odyssey-streaming-release-date-peacock-hbo-max-the-odyssey-digital-release/",
     "highlight": false,
-    "poster_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Fragment_Odyssee_2245_2.jpg/330px-Fragment_Odyssee_2245_2.jpg",
-    "poster_source": "wikipedia"
+    "poster_url": "https://image.tmdb.org/t/p/w500/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
+    "poster_source": "tmdb",
+    "rating": 8.0,
+    "rating_count": 5690,
+    "rating_source": "TMDB"
   },
   {
     "id": 165,
@@ -604,8 +700,11 @@
     "source_name": "Polygon",
     "source_url": "https://www.polygon.com/the-odyssey-christopher-nolan/",
     "highlight": false,
-    "poster_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Fragment_Odyssee_2245_2.jpg/330px-Fragment_Odyssee_2245_2.jpg",
-    "poster_source": "wikipedia"
+    "poster_url": "https://image.tmdb.org/t/p/w500/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
+    "poster_source": "tmdb",
+    "rating": 8.0,
+    "rating_count": 5690,
+    "rating_source": "TMDB"
   },
   {
     "id": 114,
@@ -620,8 +719,11 @@
     "source_name": "What's on Netflix",
     "source_url": "https://www.whats-on-netflix.com/what-to-watch/best-new-movies-on-netflix-november-2026/",
     "highlight": false,
-    "poster_url": "https://upload.wikimedia.org/wikipedia/en/0/05/Obsession_theatrical_poster.jpeg",
-    "poster_source": "wikipedia"
+    "poster_url": "https://image.tmdb.org/t/p/w500/bRwnj8WEKBCvmfeUNOukJPwB43K.jpg",
+    "poster_source": "tmdb",
+    "rating": 8.2,
+    "rating_count": 6806,
+    "rating_source": "TMDB"
   },
   {
     "id": 116,
@@ -636,8 +738,11 @@
     "source_name": "When To Stream",
     "source_url": "https://whentostream.com/when-to-streams-november-2026-preview/",
     "highlight": false,
-    "poster_url": null,
-    "poster_source": null
+    "poster_url": "https://image.tmdb.org/t/p/w500/tZg30lLnTwXFayKbVdgtk69zMim.jpg",
+    "poster_source": "tmdb",
+    "rating": 6.8,
+    "rating_count": 26,
+    "rating_source": "TMDB"
   },
   {
     "id": 115,
@@ -652,8 +757,11 @@
     "source_name": "Collider / When To Stream",
     "source_url": "https://collider.com/everything-coming-to-prime-video-november-2026/",
     "highlight": false,
-    "poster_url": "https://upload.wikimedia.org/wikipedia/en/f/f3/Madden_poster.jpeg",
-    "poster_source": "wikipedia"
+    "poster_url": "https://image.tmdb.org/t/p/w500/bRa83oPFFPqaAF3wrpVWPqqfFel.jpg",
+    "poster_source": "tmdb",
+    "rating": 6.5,
+    "rating_count": 83,
+    "rating_source": "TMDB"
   },
   {
     "id": 117,
@@ -668,8 +776,11 @@
     "source_name": "Decider",
     "source_url": "https://decider.com/2026/11/20/new-shows-movies-to-watch-this-weekend-the-altruists-on-netflix-more/",
     "highlight": false,
-    "poster_url": null,
-    "poster_source": null
+    "poster_url": "https://image.tmdb.org/t/p/w500/hiX70sXdvEPVE11QqmLuaX16gdh.jpg",
+    "poster_source": "tmdb",
+    "rating": 6.6,
+    "rating_count": 21,
+    "rating_source": "TMDB"
   },
   {
     "id": 212,
@@ -684,8 +795,11 @@
     "source_name": "When To Stream",
     "source_url": "https://whentostream.com/when-to-streams-november-2026-preview/",
     "highlight": false,
-    "poster_url": "https://upload.wikimedia.org/wikipedia/en/1/18/Steps_2026_poster.jpeg",
-    "poster_source": "wikipedia"
+    "poster_url": "https://image.tmdb.org/t/p/w500/jtfCcWZ3ZyKdgi0u7JVOxEOSSJP.jpg",
+    "poster_source": "tmdb",
+    "rating": 7.1,
+    "rating_count": 152,
+    "rating_source": "TMDB"
   },
   {
     "id": 118,
@@ -700,8 +814,11 @@
     "source_name": "TV Guide / When To Stream",
     "source_url": "https://www.tvguide.com/news/new-on-max-hbo-november-2026/",
     "highlight": false,
-    "poster_url": "https://upload.wikimedia.org/wikipedia/en/6/68/Tony_%282026_film%29_poster.jpg",
-    "poster_source": "wikipedia"
+    "poster_url": "https://image.tmdb.org/t/p/w500/uwZF5guNR5EnXkjIVTk4UPTVGiS.jpg",
+    "poster_source": "tmdb",
+    "rating": 7.3,
+    "rating_count": 252,
+    "rating_source": "TMDB"
   },
   {
     "id": 119,
@@ -716,8 +833,11 @@
     "source_name": "Paramount+",
     "source_url": "http://paramountplus.com/recommended/news/1010691/new-on-paramount-plus/?bw=4&city=15108&creative=225419978&dclid=CNuaqoeW14kDFRDbGAIdPMsU1w&dma=98&ftag=PPM-07-10cbi9c&geo=ct%3DUS&placement=408654336&st=WI&zp=53092",
     "highlight": false,
-    "poster_url": null,
-    "poster_source": null
+    "poster_url": "https://image.tmdb.org/t/p/w500/xRnGrn7Z7SC0KIBodocoU1QgDZF.jpg",
+    "poster_source": "tmdb",
+    "rating": 7.4,
+    "rating_count": 1089,
+    "rating_source": "TMDB"
   },
   {
     "id": 1,
@@ -732,8 +852,11 @@
     "source_name": "ScreenRant",
     "source_url": "https://screenrant.com/2026-tv-premiere-dates-calendar/",
     "highlight": false,
-    "poster_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Cavar_%2826999245241%29.jpg/330px-Cavar_%2826999245241%29.jpg",
-    "poster_source": "wikipedia"
+    "poster_url": "https://image.tmdb.org/t/p/w500/eyW6V0R0SzG3BqtYKhlZKGBaUCn.jpg",
+    "poster_source": "tmdb",
+    "rating": 6.0,
+    "rating_count": 21,
+    "rating_source": "TMDB"
   },
   {
     "id": 2,
@@ -748,8 +871,8 @@
     "source_name": "DIRECTV Insider",
     "source_url": "https://www.directv.com/insider/tv-premiere-dates/",
     "highlight": false,
-    "poster_url": null,
-    "poster_source": null
+    "poster_url": "https://image.tmdb.org/t/p/w500/449rpusr7ZtAqSsLcYHXqiIJfw7.jpg",
+    "poster_source": "tmdb"
   },
   {
     "id": 3,
@@ -780,8 +903,11 @@
     "source_name": "TV Guide",
     "source_url": "https://www.tvguide.com/news/new-on-amazon-prime-video-november-2026/",
     "highlight": false,
-    "poster_url": "https://upload.wikimedia.org/wikipedia/en/a/aa/Clashing_Through_the_Snow_poster.jpeg",
-    "poster_source": "wikipedia"
+    "poster_url": "https://image.tmdb.org/t/p/w500/95K1Y96ELBDL3M8kyTVb5wocCtX.jpg",
+    "poster_source": "tmdb",
+    "rating": 6.3,
+    "rating_count": 113,
+    "rating_source": "TMDB"
   },
   {
     "id": 5,
@@ -796,8 +922,8 @@
     "source_name": "DIRECTV Insider",
     "source_url": "https://www.directv.com/insider/tv-premiere-dates/",
     "highlight": false,
-    "poster_url": null,
-    "poster_source": null
+    "poster_url": "https://image.tmdb.org/t/p/w500/aqm45GsPV9G2tKJJivOaNOPYxIi.jpg",
+    "poster_source": "tmdb"
   },
   {
     "id": 143,
@@ -812,8 +938,11 @@
     "source_name": "Collider",
     "source_url": "https://collider.com/you-can-see-everything-digital-debut-box-office-removed-from-1400-theaters/",
     "highlight": false,
-    "poster_url": "https://upload.wikimedia.org/wikipedia/en/9/9d/You_Can_See_Everything_poster.jpeg",
-    "poster_source": "wikipedia"
+    "poster_url": "https://image.tmdb.org/t/p/w500/1CfIdJEAm3m1bgZ0jgjmZRxiCi5.jpg",
+    "poster_source": "tmdb",
+    "rating": 8.4,
+    "rating_count": 317,
+    "rating_source": "TMDB"
   },
   {
     "id": 101,
@@ -828,8 +957,11 @@
     "source_name": "SlashFilm",
     "source_url": "https://www.slashfilm.com/2325988/how-watch-fjord-home/",
     "highlight": false,
-    "poster_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Geirangerfjord_%286-2007%29.jpg/330px-Geirangerfjord_%286-2007%29.jpg",
-    "poster_source": "wikipedia"
+    "poster_url": "https://image.tmdb.org/t/p/w500/rhKlzjAJCEKUjxEk1qwr4bgbXlG.jpg",
+    "poster_source": "tmdb",
+    "rating": 7.2,
+    "rating_count": 192,
+    "rating_source": "TMDB"
   },
   {
     "id": 142,
@@ -844,8 +976,11 @@
     "source_name": "ComingSoon / When To Stream",
     "source_url": "https://www.comingsoon.net/movies/news/2229183-the-social-reckoning-digital-streaming-today",
     "highlight": false,
-    "poster_url": "https://upload.wikimedia.org/wikipedia/en/a/a1/The_Social_Reckoning_poster.jpeg",
-    "poster_source": "wikipedia"
+    "poster_url": "https://image.tmdb.org/t/p/w500/vWbEuI3LuFOGYZIxESLAmwFwtvr.jpg",
+    "poster_source": "tmdb",
+    "rating": 6.9,
+    "rating_count": 228,
+    "rating_source": "TMDB"
   },
   {
     "id": 145,
@@ -860,8 +995,11 @@
     "source_name": "Watch Darkly / When To Stream",
     "source_url": "https://www.watchdarkly.com/articles/breeder-2026",
     "highlight": false,
-    "poster_url": null,
-    "poster_source": null
+    "poster_url": "https://image.tmdb.org/t/p/w500/alsb3UC17kxIcytLWvwkmL0STgU.jpg",
+    "poster_source": "tmdb",
+    "rating": 7.1,
+    "rating_count": 60,
+    "rating_source": "TMDB"
   },
   {
     "id": 144,
@@ -876,8 +1014,11 @@
     "source_name": "Decider / 新浪新闻",
     "source_url": "https://decider.com/2026/11/23/watch-wicker-movie-streaming-release-date-wicker-digital-release/",
     "highlight": false,
-    "poster_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Apples_in_basket_2018_G1.jpg/330px-Apples_in_basket_2018_G1.jpg",
-    "poster_source": "wikipedia"
+    "poster_url": "https://image.tmdb.org/t/p/w500/6FcBZOKvyrLCKGCyBG0ySCR4okt.jpg",
+    "poster_source": "tmdb",
+    "rating": 7.6,
+    "rating_count": 102,
+    "rating_source": "TMDB"
   },
   {
     "id": 6,
@@ -892,8 +1033,11 @@
     "source_name": "DIRECTV Insider",
     "source_url": "https://www.directv.com/insider/tv-premiere-dates/",
     "highlight": false,
-    "poster_url": null,
-    "poster_source": null
+    "poster_url": "https://image.tmdb.org/t/p/w500/dydflxYhZ0UCS5gaz8iCKFcEAvE.jpg",
+    "poster_source": "tmdb",
+    "rating": 6.6,
+    "rating_count": 10,
+    "rating_source": "TMDB"
   },
   {
     "id": 121,
@@ -908,8 +1052,11 @@
     "source_name": "Vital Thrills / When To Stream",
     "source_url": "https://www.vitalthrills.com/apple-tv-november-2026/",
     "highlight": false,
-    "poster_url": "https://upload.wikimedia.org/wikipedia/en/5/5b/Way_of_the_Warrior_Kid_poster.jpg",
-    "poster_source": "wikipedia"
+    "poster_url": "https://image.tmdb.org/t/p/w500/atI81xXKNVah7PJFBo3aXqQKtnG.jpg",
+    "poster_source": "tmdb",
+    "rating": 8.0,
+    "rating_count": 114,
+    "rating_source": "TMDB"
   },
   {
     "id": 120,
@@ -924,8 +1071,11 @@
     "source_name": "TV Guide / When To Stream",
     "source_url": "https://www.tvguide.com/news/new-netflix-shows-and-movies-november-2026/",
     "highlight": false,
-    "poster_url": "https://upload.wikimedia.org/wikipedia/en/7/72/The_Mosquito_Bowl_poster.jpeg",
-    "poster_source": "wikipedia"
+    "poster_url": "https://image.tmdb.org/t/p/w500/wf5oOf7Em9bBoXniXiXvnGtZ6qs.jpg",
+    "poster_source": "tmdb",
+    "rating": 7.5,
+    "rating_count": 134,
+    "rating_source": "TMDB"
   },
   {
     "id": 7,
@@ -940,8 +1090,11 @@
     "source_name": "TV Guide",
     "source_url": "https://www.tvguide.com/news/new-on-amazon-prime-video-november-2026/",
     "highlight": true,
-    "poster_url": "https://upload.wikimedia.org/wikipedia/en/b/b8/Blade-Runner-2099-Poster-Official.jpg",
-    "poster_source": "wikipedia"
+    "poster_url": "https://image.tmdb.org/t/p/w500/d8IKBDXQvj3d6clsjqydT4xcw14.jpg",
+    "poster_source": "tmdb",
+    "rating": 6.1,
+    "rating_count": 107,
+    "rating_source": "TMDB"
   },
   {
     "id": 8,
@@ -956,8 +1109,11 @@
     "source_name": "ScreenRant",
     "source_url": "https://screenrant.com/2026-tv-premiere-dates-calendar/",
     "highlight": false,
-    "poster_url": null,
-    "poster_source": null
+    "poster_url": "https://image.tmdb.org/t/p/w500/iKL02GmejLCGBJr7XHU82vvqA1C.jpg",
+    "poster_source": "tmdb",
+    "rating": 6.9,
+    "rating_count": 128,
+    "rating_source": "TMDB"
   },
   {
     "id": 215,
@@ -972,8 +1128,11 @@
     "source_name": "When To Stream",
     "source_url": "https://whentostream.com/when-to-streams-november-2026-preview/",
     "highlight": false,
-    "poster_url": "https://upload.wikimedia.org/wikipedia/en/2/24/Couture_poster.jpeg",
-    "poster_source": "wikipedia"
+    "poster_url": "https://image.tmdb.org/t/p/w500/pie2ouNdXYKEMXtF2Kvj0H4LzOr.jpg",
+    "poster_source": "tmdb",
+    "rating": 6.3,
+    "rating_count": 91,
+    "rating_source": "TMDB"
   },
   {
     "id": 216,
@@ -988,8 +1147,11 @@
     "source_name": "When To Stream",
     "source_url": "https://whentostream.com/when-to-streams-november-2026-preview/",
     "highlight": false,
-    "poster_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Speedsuit.jpg/330px-Speedsuit.jpg",
-    "poster_source": "wikipedia"
+    "poster_url": "https://image.tmdb.org/t/p/w500/vJk2TW1QZAmBiD7oj9ZF9EPTYY1.jpg",
+    "poster_source": "tmdb",
+    "rating": 8.1,
+    "rating_count": 909,
+    "rating_source": "TMDB"
   },
   {
     "id": 9,
@@ -1004,8 +1166,11 @@
     "source_name": "FanFest",
     "source_url": "https://fanfest.com/streaming-premiere-calendar/",
     "highlight": false,
-    "poster_url": "https://upload.wikimedia.org/wikipedia/en/5/51/The_Magic_Faraway_Tree.jpg",
-    "poster_source": "wikipedia"
+    "poster_url": "https://image.tmdb.org/t/p/w500/udXvLxC5gAqN8SinemyFBEcHpTf.jpg",
+    "poster_source": "tmdb",
+    "rating": 6.9,
+    "rating_count": 126,
+    "rating_source": "TMDB"
   },
   {
     "id": 10,
@@ -1020,8 +1185,8 @@
     "source_name": "Metacritic",
     "source_url": "https://www.metacritic.com/news/tv-premiere-dates/",
     "highlight": false,
-    "poster_url": null,
-    "poster_source": null
+    "poster_url": "https://image.tmdb.org/t/p/w500/hyeUQX6kwouMca3BY6afqbFkTwr.jpg",
+    "poster_source": "tmdb"
   },
   {
     "id": 13,
@@ -1036,8 +1201,8 @@
     "source_name": "Metacritic",
     "source_url": "https://www.metacritic.com/news/tv-premiere-dates/",
     "highlight": false,
-    "poster_url": null,
-    "poster_source": null
+    "poster_url": "https://image.tmdb.org/t/p/w500/sv6XxYblK99shoVkPI3uMa3bA4.jpg",
+    "poster_source": "tmdb"
   },
   {
     "id": 15,
@@ -1052,8 +1217,8 @@
     "source_name": "TV Insider",
     "source_url": "https://www.tvinsider.com/1304375/december-2026-streaming-guide-netflix-hulu-paramount-more/",
     "highlight": false,
-    "poster_url": null,
-    "poster_source": null
+    "poster_url": "https://image.tmdb.org/t/p/w500/5Vlyc2VqJTA0U4A4Sbq0juXc8Rm.jpg",
+    "poster_source": "tmdb"
   },
   {
     "id": 12,
@@ -1068,8 +1233,8 @@
     "source_name": "TheWrap",
     "source_url": "https://www.thewrap.com/creative-content/what-to-watch/new-on-netflix-december-2026/",
     "highlight": false,
-    "poster_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/INF3-270_Anti-rumour_and_careless_talk_Keep_mum_-_she%27s_not_so_dumb.jpg/330px-INF3-270_Anti-rumour_and_careless_talk_Keep_mum_-_she%27s_not_so_dumb.jpg",
-    "poster_source": "wikipedia"
+    "poster_url": "https://image.tmdb.org/t/p/w500/ruemgLWmxeq6d7B1IlO80NMVvPC.jpg",
+    "poster_source": "tmdb"
   },
   {
     "id": 11,
@@ -1084,8 +1249,8 @@
     "source_name": "TheWrap",
     "source_url": "https://www.thewrap.com/creative-content/what-to-watch/new-on-netflix-december-2026/",
     "highlight": false,
-    "poster_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Shield-Trinity-Scutum-Fidei-English.svg/330px-Shield-Trinity-Scutum-Fidei-English.svg.png",
-    "poster_source": "wikipedia"
+    "poster_url": "https://image.tmdb.org/t/p/w500/d5n8wccPZ9UVr4Qx8SpYvXCER4R.jpg",
+    "poster_source": "tmdb"
   },
   {
     "id": 14,
@@ -1100,8 +1265,8 @@
     "source_name": "TheWrap",
     "source_url": "https://www.thewrap.com/creative-content/what-to-watch/new-on-netflix-december-2026/",
     "highlight": false,
-    "poster_url": null,
-    "poster_source": null
+    "poster_url": "https://image.tmdb.org/t/p/w500/r8tKHGq3Vh2cl52vDeqdTt9SSqK.jpg",
+    "poster_source": "tmdb"
   },
   {
     "id": 148,
@@ -1116,8 +1281,8 @@
     "source_name": "MovieGuide",
     "source_url": "https://www.movieguide.org/news-articles/god-with-us-sets-digital-release-date-after-theatrical-opening.html",
     "highlight": false,
-    "poster_url": null,
-    "poster_source": null
+    "poster_url": "https://image.tmdb.org/t/p/w500/b76W8HKf1dOUBXNjlTHBgY5eSce.jpg",
+    "poster_source": "tmdb"
   },
   {
     "id": 168,
@@ -1132,8 +1297,11 @@
     "source_name": "HD Report / JoBlo",
     "source_url": "https://hd-report.com/2026/11/29/4k-blu-ray-releases-dec-2026/",
     "highlight": false,
-    "poster_url": "https://upload.wikimedia.org/wikipedia/en/4/47/Practical_Magic_2_%28film_poster%29.png",
-    "poster_source": "wikipedia"
+    "poster_url": "https://image.tmdb.org/t/p/w500/ogwQOLbCfncjvBhFb5l0OmQH8KC.jpg",
+    "poster_source": "tmdb",
+    "rating": 7.2,
+    "rating_count": 415,
+    "rating_source": "TMDB"
   },
   {
     "id": 171,
@@ -1148,8 +1316,11 @@
     "source_name": "HD Report",
     "source_url": "https://hd-report.com/2026/11/29/4k-blu-ray-releases-dec-2026/",
     "highlight": false,
-    "poster_url": null,
-    "poster_source": null
+    "poster_url": "https://image.tmdb.org/t/p/w500/bMXWXKM9ydUmMTNvDnYo9QtCBRt.jpg",
+    "poster_source": "tmdb",
+    "rating": 7.2,
+    "rating_count": 4176,
+    "rating_source": "TMDB"
   },
   {
     "id": 16,
@@ -1164,8 +1335,11 @@
     "source_name": "TV Insider",
     "source_url": "https://www.tvinsider.com/1304375/december-2026-streaming-guide-netflix-hulu-paramount-more/",
     "highlight": false,
-    "poster_url": null,
-    "poster_source": null
+    "poster_url": "https://image.tmdb.org/t/p/w500/c2sBZga1A6cQnKfsDjSXddhmkad.jpg",
+    "poster_source": "tmdb",
+    "rating": 8.4,
+    "rating_count": 28,
+    "rating_source": "TMDB"
   },
   {
     "id": 169,
@@ -1180,8 +1354,11 @@
     "source_name": "HD Report",
     "source_url": "https://hd-report.com/2026/11/29/4k-blu-ray-releases-dec-2026/",
     "highlight": false,
-    "poster_url": "https://upload.wikimedia.org/wikipedia/en/a/a1/The_Dog_Stars.jpg",
-    "poster_source": "wikipedia"
+    "poster_url": "https://image.tmdb.org/t/p/w500/5O616X9vmRzQdB68PHzBewPittd.jpg",
+    "poster_source": "tmdb",
+    "rating": 7.2,
+    "rating_count": 1098,
+    "rating_source": "TMDB"
   },
   {
     "id": 170,
@@ -1196,8 +1373,11 @@
     "source_name": "HD Report",
     "source_url": "https://hd-report.com/2026/11/29/4k-blu-ray-releases-dec-2026/",
     "highlight": false,
-    "poster_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Nashville_from_Cumberland_River_September_2026_005.jpg/330px-Nashville_from_Cumberland_River_September_2026_005.jpg",
-    "poster_source": "wikipedia"
+    "poster_url": "https://image.tmdb.org/t/p/w500/twl4ovyjb8muFKvZmcCDzPR0hy1.jpg",
+    "poster_source": "tmdb",
+    "rating": 7.3,
+    "rating_count": 497,
+    "rating_source": "TMDB"
   },
   {
     "id": 146,
@@ -1212,8 +1392,11 @@
     "source_name": "Decider / When To Stream",
     "source_url": "https://decider.com/2026/11/30/street-fighter-movie-streaming-release-date-street-fighter-2026-digital-release/",
     "highlight": false,
-    "poster_url": "https://upload.wikimedia.org/wikipedia/en/e/e9/Street_Fighter_Logo.png",
-    "poster_source": "wikipedia"
+    "poster_url": "https://image.tmdb.org/t/p/w500/dJPT2Uf12X6aFg8i5N67NTpIZ9t.jpg",
+    "poster_source": "tmdb",
+    "rating": 6.4,
+    "rating_count": 441,
+    "rating_source": "TMDB"
   },
   {
     "id": 17,
@@ -1244,8 +1427,11 @@
     "source_name": "HD Report / JoBlo",
     "source_url": "https://hd-report.com/2026/11/29/4k-blu-ray-releases-dec-2026/",
     "highlight": false,
-    "poster_url": "https://upload.wikimedia.org/wikipedia/en/c/c0/Coyote_vs._Acme_poster.jpg",
-    "poster_source": "wikipedia"
+    "poster_url": "https://image.tmdb.org/t/p/w500/kYDCl2y0VPvhT5eYWbMRInPoB03.jpg",
+    "poster_source": "tmdb",
+    "rating": 8.2,
+    "rating_count": 1599,
+    "rating_source": "TMDB"
   },
   {
     "id": 147,
@@ -1260,8 +1446,11 @@
     "source_name": "Collider",
     "source_url": "https://collider.com/whalefall-austin-abrams-december-1-digital-release/",
     "highlight": false,
-    "poster_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Whalefall_hires.jpg/330px-Whalefall_hires.jpg",
-    "poster_source": "wikipedia"
+    "poster_url": "https://image.tmdb.org/t/p/w500/vjTYUTgh9nO88i6HZ4YPRhiFL05.jpg",
+    "poster_source": "tmdb",
+    "rating": 6.6,
+    "rating_count": 167,
+    "rating_source": "TMDB"
   },
   {
     "id": 166,
@@ -1308,8 +1497,11 @@
     "source_name": "TheWrap",
     "source_url": "https://www.thewrap.com/creative-content/what-to-watch/new-on-netflix-december-2026/",
     "highlight": false,
-    "poster_url": "https://upload.wikimedia.org/wikipedia/en/1/15/La_Bola_Negra_Teaser.jpg",
-    "poster_source": "wikipedia"
+    "poster_url": "https://image.tmdb.org/t/p/w500/7HwFQTMghL6HOvzEnXYUvyuZXeh.jpg",
+    "poster_source": "tmdb",
+    "rating": 7.9,
+    "rating_count": 279,
+    "rating_source": "TMDB"
   },
   {
     "id": 18,
@@ -1324,8 +1516,8 @@
     "source_name": "Don't Lose The Remote",
     "source_url": "https://www.dontlosetheremote.com/new-on-streaming-us-december-2026/",
     "highlight": false,
-    "poster_url": "https://upload.wikimedia.org/wikipedia/en/4/48/In_a_holidaze.jpg",
-    "poster_source": "wikipedia"
+    "poster_url": "https://image.tmdb.org/t/p/w500/24ewAqveU52JJ7yywHQs0XiLUsa.jpg",
+    "poster_source": "tmdb"
   },
   {
     "id": 21,
@@ -1340,8 +1532,8 @@
     "source_name": "Don't Lose The Remote",
     "source_url": "https://www.dontlosetheremote.com/new-on-streaming-us-december-2026/",
     "highlight": false,
-    "poster_url": "https://upload.wikimedia.org/wikipedia/en/8/8b/The_Man_with_the_Bag_poster.jpg",
-    "poster_source": "wikipedia"
+    "poster_url": "https://image.tmdb.org/t/p/w500/s5nq2q5tB9N0nUYsZE9LR1BuQw6.jpg",
+    "poster_source": "tmdb"
   },
   {
     "id": 22,
@@ -1356,8 +1548,11 @@
     "source_name": "Vital Thrills",
     "source_url": "https://www.vitalthrills.com/apple-tv-december-2026/",
     "highlight": false,
-    "poster_url": null,
-    "poster_source": null
+    "poster_url": "https://image.tmdb.org/t/p/w500/lUGG3lxIF3f2N796t4aHmxDhLK5.jpg",
+    "poster_source": "tmdb",
+    "rating": 7.2,
+    "rating_count": 242,
+    "rating_source": "TMDB"
   },
   {
     "id": 20,
@@ -1372,8 +1567,8 @@
     "source_name": "TheWrap",
     "source_url": "https://www.thewrap.com/creative-content/what-to-watch/new-on-netflix-december-2026/",
     "highlight": false,
-    "poster_url": "https://upload.wikimedia.org/wikipedia/en/c/c4/El_buen_patr%C3%B3n.jpeg",
-    "poster_source": "wikipedia"
+    "poster_url": "https://image.tmdb.org/t/p/w500/jFegOdn5pjSP9eh4XalLSiPwenn.jpg",
+    "poster_source": "tmdb"
   },
   {
     "id": 26,
@@ -1388,8 +1583,11 @@
     "source_name": "TV Insider",
     "source_url": "https://www.tvinsider.com/1304375/december-2026-streaming-guide-netflix-hulu-paramount-more/",
     "highlight": false,
-    "poster_url": "https://upload.wikimedia.org/wikipedia/en/3/32/By_Any_Means_poster.jpeg",
-    "poster_source": "wikipedia"
+    "poster_url": "https://image.tmdb.org/t/p/w500/85CvGoeXAcSSWy6So2DRD8ItJAN.jpg",
+    "poster_source": "tmdb",
+    "rating": 6.7,
+    "rating_count": 133,
+    "rating_source": "TMDB"
   },
   {
     "id": 27,
@@ -1404,8 +1602,11 @@
     "source_name": "Den of Geek",
     "source_url": "https://www.denofgeek.com/tv/tv-premiere-dates-calendar/",
     "highlight": false,
-    "poster_url": null,
-    "poster_source": null
+    "poster_url": "https://image.tmdb.org/t/p/w500/cPPhduQk1eX0MAE2JDaQRh3UZB5.jpg",
+    "poster_source": "tmdb",
+    "rating": 8.2,
+    "rating_count": 164,
+    "rating_source": "TMDB"
   },
   {
     "id": 24,
@@ -1420,8 +1621,11 @@
     "source_name": "TheWrap",
     "source_url": "https://www.thewrap.com/creative-content/what-to-watch/new-on-netflix-december-2026/",
     "highlight": true,
-    "poster_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/PrideAndPrejudiceTitlePage.jpg/330px-PrideAndPrejudiceTitlePage.jpg",
-    "poster_source": "wikipedia"
+    "poster_url": "https://image.tmdb.org/t/p/w500/7od3Mob2qu5lL1l5RsdV6xuEquw.jpg",
+    "poster_source": "tmdb",
+    "rating": 8.2,
+    "rating_count": 590,
+    "rating_source": "TMDB"
   },
   {
     "id": 25,
@@ -1436,8 +1640,8 @@
     "source_name": "TheWrap",
     "source_url": "https://www.thewrap.com/creative-content/what-to-watch/new-on-netflix-december-2026/",
     "highlight": false,
-    "poster_url": null,
-    "poster_source": null
+    "poster_url": "https://image.tmdb.org/t/p/w500/lGfdmmjT8HEVNhaXm1AvWLvdlii.jpg",
+    "poster_source": "tmdb"
   },
   {
     "id": 37,
@@ -1452,8 +1656,11 @@
     "source_name": "TV Guide",
     "source_url": "https://www.tvguide.com/news/new-on-peacock/",
     "highlight": false,
-    "poster_url": "https://upload.wikimedia.org/wikipedia/en/a/a9/One_Night_Only_poster.jpg",
-    "poster_source": "wikipedia"
+    "poster_url": "https://image.tmdb.org/t/p/w500/f1v8IcYcQggeq1N0unoMJMrzTd9.jpg",
+    "poster_source": "tmdb",
+    "rating": 6.5,
+    "rating_count": 288,
+    "rating_source": "TMDB"
   },
   {
     "id": 35,
@@ -1468,8 +1675,11 @@
     "source_name": "Warner Bros. Discovery Press",
     "source_url": "https://press.wbd.com/us/media-release/whats-new-hbo-max-december-2?language_content_entity=en&fb",
     "highlight": false,
-    "poster_url": null,
-    "poster_source": null
+    "poster_url": "https://image.tmdb.org/t/p/w500/yrGQwoY9XUglAlCDzsIlr3ws4pM.jpg",
+    "poster_source": "tmdb",
+    "rating": 5.5,
+    "rating_count": 24,
+    "rating_source": "TMDB"
   },
   {
     "id": 32,
@@ -1484,8 +1694,8 @@
     "source_name": "Fantasy Land News",
     "source_url": "https://www.fantasylandnews.com/2026/11/30/new-on-disney-plus-december-2026/",
     "highlight": false,
-    "poster_url": null,
-    "poster_source": null
+    "poster_url": "https://image.tmdb.org/t/p/w500/aHHIMSaXLnHZlWW15cZx9bBc0kq.jpg",
+    "poster_source": "tmdb"
   },
   {
     "id": 34,
@@ -1516,8 +1726,11 @@
     "source_name": "TVLine",
     "source_url": "https://tvline-com-8mcx.imagizer.com/2325123/december-2026-tv-schedule-what-to-watch-printable-calendar-premieres-finales-streaming-list/",
     "highlight": false,
-    "poster_url": "https://upload.wikimedia.org/wikipedia/en/a/ac/Iwantyoursexcover.jpg",
-    "poster_source": "wikipedia"
+    "poster_url": "https://image.tmdb.org/t/p/w500/pR7SIX3AwqdoD96OI44oLG98e7g.jpg",
+    "poster_source": "tmdb",
+    "rating": 5.9,
+    "rating_count": 137,
+    "rating_source": "TMDB"
   },
   {
     "id": 149,
@@ -1548,8 +1761,11 @@
     "source_name": "TheWrap",
     "source_url": "https://www.thewrap.com/creative-content/what-to-watch/new-on-netflix-december-2026/",
     "highlight": false,
-    "poster_url": null,
-    "poster_source": null
+    "poster_url": "https://image.tmdb.org/t/p/w500/wUtoD67q4BnRUwikUbT6M38d5oj.jpg",
+    "poster_source": "tmdb",
+    "rating": 6.6,
+    "rating_count": 68,
+    "rating_source": "TMDB"
   },
   {
     "id": 150,
@@ -1564,8 +1780,8 @@
     "source_name": "Movie Insider",
     "source_url": "https://www.movieinsider.com/movies/december/2026/4",
     "highlight": false,
-    "poster_url": "https://upload.wikimedia.org/wikipedia/en/7/75/DreamQuil_poster.jpg",
-    "poster_source": "wikipedia"
+    "poster_url": "https://image.tmdb.org/t/p/w500/ff4e7wiMRwus8p5wdUzy3jmTZP8.jpg",
+    "poster_source": "tmdb"
   },
   {
     "id": 33,
@@ -1580,8 +1796,11 @@
     "source_name": "Fantasy Land News",
     "source_url": "https://www.fantasylandnews.com/2026/11/30/new-on-disney-plus-december-2026/",
     "highlight": false,
-    "poster_url": null,
-    "poster_source": null
+    "poster_url": "https://image.tmdb.org/t/p/w500/zofPiEpwCRYaezOncTlQwXebHFU.jpg",
+    "poster_source": "tmdb",
+    "rating": 7.3,
+    "rating_count": 893,
+    "rating_source": "TMDB"
   },
   {
     "id": 30,
@@ -1596,8 +1815,8 @@
     "source_name": "TheWrap",
     "source_url": "https://www.thewrap.com/creative-content/what-to-watch/new-on-netflix-december-2026/",
     "highlight": false,
-    "poster_url": null,
-    "poster_source": null
+    "poster_url": "https://image.tmdb.org/t/p/w500/dP2wGaEjAD2VgraSGFzVo8HhtzF.jpg",
+    "poster_source": "tmdb"
   },
   {
     "id": 28,
@@ -1612,8 +1831,8 @@
     "source_name": "Don't Lose The Remote",
     "source_url": "https://www.dontlosetheremote.com/new-on-streaming-us-december-2026/",
     "highlight": false,
-    "poster_url": null,
-    "poster_source": null
+    "poster_url": "https://image.tmdb.org/t/p/w500/r40Ez6NORhNfjzcnsbpb1xDycuF.jpg",
+    "poster_source": "tmdb"
   },
   {
     "id": 31,
@@ -1628,8 +1847,11 @@
     "source_name": "Den of Geek",
     "source_url": "https://www.denofgeek.com/tv/tv-premiere-dates-calendar/",
     "highlight": false,
-    "poster_url": null,
-    "poster_source": null
+    "poster_url": "https://image.tmdb.org/t/p/w500/mFU6ZPAs6g8Y9Eld28GULJYt3rC.jpg",
+    "poster_source": "tmdb",
+    "rating": 7.2,
+    "rating_count": 349,
+    "rating_source": "TMDB"
   },
   {
     "id": 39,
@@ -1644,8 +1866,8 @@
     "source_name": "FanBolt",
     "source_url": "https://www.fanbolt.com/191051/disney-in-december-2026-from-diary-of-a-wimpy-kid-christmas-to-percy-jackson-season-3/",
     "highlight": false,
-    "poster_url": null,
-    "poster_source": null
+    "poster_url": "https://image.tmdb.org/t/p/w500/q7xP1R89fH00YcjhCSAXvJtdTHq.jpg",
+    "poster_source": "tmdb"
   },
   {
     "id": 38,
@@ -1660,8 +1882,8 @@
     "source_name": "On Backstage",
     "source_url": "https://www.onbackstage.com/tv/new-on-prime-video-december-2026",
     "highlight": false,
-    "poster_url": "https://thumb.wikimedia.org/wikipedia/en/thumb/e/ed/Sacred_Jewel_poster.png/330px-Sacred_Jewel_poster.png",
-    "poster_source": "wikipedia"
+    "poster_url": "https://image.tmdb.org/t/p/w500/2mDpdgBOH52W91wgzqXtxD7ajiZ.jpg",
+    "poster_source": "tmdb"
   },
   {
     "id": 41,
@@ -1676,8 +1898,11 @@
     "source_name": "Warner Bros. Discovery Press",
     "source_url": "https://press.wbd.com/us/media-release/whats-new-hbo-max-december-2?language_content_entity=en&fb",
     "highlight": false,
-    "poster_url": null,
-    "poster_source": null
+    "poster_url": "https://image.tmdb.org/t/p/w500/9IF5DMeUcEaPXclFAfyMGP8CRg5.jpg",
+    "poster_source": "tmdb",
+    "rating": 7.2,
+    "rating_count": 286,
+    "rating_source": "TMDB"
   },
   {
     "id": 40,
@@ -1692,8 +1917,11 @@
     "source_name": "TheWrap",
     "source_url": "https://www.thewrap.com/creative-content/what-to-watch/new-on-netflix-december-2026/",
     "highlight": false,
-    "poster_url": "https://upload.wikimedia.org/wikipedia/en/1/1f/You%2C_Me_%26_Tuscany_poster.jpg",
-    "poster_source": "wikipedia"
+    "poster_url": "https://image.tmdb.org/t/p/w500/mJS0IF7Af3WpPRhSTDT6rGpiLzw.jpg",
+    "poster_source": "tmdb",
+    "rating": 7.3,
+    "rating_count": 127,
+    "rating_source": "TMDB"
   },
   {
     "id": 43,
@@ -1724,8 +1952,11 @@
     "source_name": "Cancelled Sci Fi",
     "source_url": "https://www.cancelledscifi.com/2026/11/30/all-of-the-sci-fi-and-fantasy-tv-shows-and-movies-coming-to-streaming-in-december-2026/",
     "highlight": false,
-    "poster_url": null,
-    "poster_source": null
+    "poster_url": "https://image.tmdb.org/t/p/w500/360qdtu2hLnqMu8SVHMywn420w1.jpg",
+    "poster_source": "tmdb",
+    "rating": 9.1,
+    "rating_count": 518,
+    "rating_source": "TMDB"
   },
   {
     "id": 240,
@@ -1740,8 +1971,11 @@
     "source_name": "JoBlo",
     "source_url": "https://www.joblo.com/new-movies/disc/",
     "highlight": false,
-    "poster_url": "https://upload.wikimedia.org/wikipedia/en/1/17/Bullitt_poster.jpg",
-    "poster_source": "wikipedia"
+    "poster_url": "https://image.tmdb.org/t/p/w500/2ffzF1WmeXtH420fSUoCrecFvDA.jpg",
+    "poster_source": "tmdb",
+    "rating": 7.2,
+    "rating_count": 1379,
+    "rating_source": "TMDB"
   },
   {
     "id": 154,
@@ -1756,8 +1990,11 @@
     "source_name": "When To Stream",
     "source_url": "https://whentostream.com/klara-and-the-sun-digital-streaming-release-date-revealed/",
     "highlight": false,
-    "poster_url": "https://upload.wikimedia.org/wikipedia/en/2/26/Klara_and_the_Sun_%28Kazuo_Ishiguro%29.png",
-    "poster_source": "wikipedia"
+    "poster_url": "https://image.tmdb.org/t/p/w500/xqovj2p6HRsgHxN81qYAYF4StgM.jpg",
+    "poster_source": "tmdb",
+    "rating": 6.1,
+    "rating_count": 36,
+    "rating_source": "TMDB"
   },
   {
     "id": 175,
@@ -1772,8 +2009,11 @@
     "source_name": "HD Report / JoBlo",
     "source_url": "https://hd-report.com/2026/11/29/4k-blu-ray-releases-dec-2026/",
     "highlight": false,
-    "poster_url": "https://upload.wikimedia.org/wikipedia/en/1/12/No_Other_Choice_film_poster.jpeg",
-    "poster_source": "wikipedia"
+    "poster_url": "https://image.tmdb.org/t/p/w500/sBpxTGLzKnvPSVtL5yQYpSxvKEb.jpg",
+    "poster_source": "tmdb",
+    "rating": 7.5,
+    "rating_count": 1421,
+    "rating_source": "TMDB"
   },
   {
     "id": 156,
@@ -1788,8 +2028,8 @@
     "source_name": "LikeHorror",
     "source_url": "https://likehorror.com/news/grin-horror-movie-december-2026-digital-release/",
     "highlight": false,
-    "poster_url": null,
-    "poster_source": null
+    "poster_url": "https://image.tmdb.org/t/p/w500/qgkbvV1VQyQwofv9dU8PSX5y6bX.jpg",
+    "poster_source": "tmdb"
   },
   {
     "id": 44,
@@ -1804,8 +2044,11 @@
     "source_name": "TV Insider",
     "source_url": "https://www.tvinsider.com/1304375/december-2026-streaming-guide-netflix-hulu-paramount-more/",
     "highlight": false,
-    "poster_url": null,
-    "poster_source": null
+    "poster_url": "https://image.tmdb.org/t/p/w500/tvdmO28R440JQVdThrNPrOl5vBm.jpg",
+    "poster_source": "tmdb",
+    "rating": 8.4,
+    "rating_count": 2354,
+    "rating_source": "TMDB"
   },
   {
     "id": 152,
@@ -1820,8 +2063,11 @@
     "source_name": "Collider",
     "source_url": "https://collider.com/how-to-rob-a-bank-removed-from-2000-theaters-box-office/",
     "highlight": false,
-    "poster_url": "https://upload.wikimedia.org/wikipedia/en/9/92/How_to_Rob_a_Bank_poster.jpg",
-    "poster_source": "wikipedia"
+    "poster_url": "https://image.tmdb.org/t/p/w500/ifYDZkr2qkHFz87TNVvlxajOxl5.jpg",
+    "poster_source": "tmdb",
+    "rating": 6.6,
+    "rating_count": 75,
+    "rating_source": "TMDB"
   },
   {
     "id": 173,
@@ -1836,8 +2082,11 @@
     "source_name": "HD Report",
     "source_url": "https://hd-report.com/2026/11/29/4k-blu-ray-releases-dec-2026/",
     "highlight": false,
-    "poster_url": null,
-    "poster_source": null
+    "poster_url": "https://image.tmdb.org/t/p/w500/dEDLY3KeghKFzks5nTDWdigVikr.jpg",
+    "poster_source": "tmdb",
+    "rating": 7.0,
+    "rating_count": 3324,
+    "rating_source": "TMDB"
   },
   {
     "id": 153,
@@ -1852,8 +2101,11 @@
     "source_name": "Collider",
     "source_url": "https://collider.com/dc-clayface-removed-from-theaters/",
     "highlight": false,
-    "poster_url": "https://thumb.wikimedia.org/wikipedia/en/thumb/8/8d/Clayfaces.jpg/330px-Clayfaces.jpg",
-    "poster_source": "wikipedia"
+    "poster_url": "https://image.tmdb.org/t/p/w500/9l1NuFjel2j89hiuiJbsxfblqjy.jpg",
+    "poster_source": "tmdb",
+    "rating": 7.4,
+    "rating_count": 516,
+    "rating_source": "TMDB"
   },
   {
     "id": 45,
@@ -1884,8 +2136,11 @@
     "source_name": "HD Report / JoBlo",
     "source_url": "https://hd-report.com/2026/11/29/4k-blu-ray-releases-dec-2026/",
     "highlight": false,
-    "poster_url": "https://upload.wikimedia.org/wikipedia/en/f/f1/Englishpatient.jpg",
-    "poster_source": "wikipedia"
+    "poster_url": "https://image.tmdb.org/t/p/w500/8eHHqMg8qEYtVw8LQLygsHXSR2q.jpg",
+    "poster_source": "tmdb",
+    "rating": 7.1,
+    "rating_count": 2522,
+    "rating_source": "TMDB"
   },
   {
     "id": 151,
@@ -1900,8 +2155,11 @@
     "source_name": "Movie Insider / WhichOTT",
     "source_url": "https://www.movieinsider.com/m9508/wildwood",
     "highlight": false,
-    "poster_url": "https://upload.wikimedia.org/wikipedia/en/a/aa/Wildwood_2026_poster.jpg",
-    "poster_source": "wikipedia"
+    "poster_url": "https://image.tmdb.org/t/p/w500/snFM00mpNAfUzUtkdEW0uDEvXA0.jpg",
+    "poster_source": "tmdb",
+    "rating": 8.5,
+    "rating_count": 340,
+    "rating_source": "TMDB"
   },
   {
     "id": 172,
@@ -1916,8 +2174,11 @@
     "source_name": "HD Report",
     "source_url": "https://hd-report.com/2026/11/29/4k-blu-ray-releases-dec-2026/",
     "highlight": false,
-    "poster_url": "https://upload.wikimedia.org/wikipedia/en/9/95/Avatar_Fire_and_Ash_poster.jpeg",
-    "poster_source": "wikipedia"
+    "poster_url": "https://image.tmdb.org/t/p/w500/bRBeSHfGHwkEpImlhxPmOcUsaeg.jpg",
+    "poster_source": "tmdb",
+    "rating": 7.6,
+    "rating_count": 4760,
+    "rating_source": "TMDB"
   },
   {
     "id": 178,
@@ -1948,8 +2209,11 @@
     "source_name": "Movie Insider",
     "source_url": "https://www.movieinsider.com/movies/december/2026/8",
     "highlight": false,
-    "poster_url": "https://upload.wikimedia.org/wikipedia/en/0/08/DrummerBoy.jpeg",
-    "poster_source": "wikipedia"
+    "poster_url": "https://image.tmdb.org/t/p/w500/bhjdgMm2fFrysSzVqv5RwRwIbVf.jpg",
+    "poster_source": "tmdb",
+    "rating": 8.8,
+    "rating_count": 11,
+    "rating_source": "TMDB"
   },
   {
     "id": 47,
@@ -1964,8 +2228,8 @@
     "source_name": "TheWrap",
     "source_url": "https://www.thewrap.com/creative-content/what-to-watch/new-on-netflix-december-2026/",
     "highlight": false,
-    "poster_url": null,
-    "poster_source": null
+    "poster_url": "https://image.tmdb.org/t/p/w500/qNFhh1JqBAtJti0w2ztLEvZKvKT.jpg",
+    "poster_source": "tmdb"
   },
   {
     "id": 48,
@@ -1980,8 +2244,8 @@
     "source_name": "TheWrap",
     "source_url": "https://www.thewrap.com/creative-content/what-to-watch/new-on-netflix-december-2026/",
     "highlight": false,
-    "poster_url": null,
-    "poster_source": null
+    "poster_url": "https://image.tmdb.org/t/p/w500/dz8ilt25h9BOZ3tHw6JMNzd7Srt.jpg",
+    "poster_source": "tmdb"
   },
   {
     "id": 49,
@@ -1996,8 +2260,8 @@
     "source_name": "TV Insider",
     "source_url": "https://www.tvinsider.com/1304375/december-2026-streaming-guide-netflix-hulu-paramount-more/",
     "highlight": false,
-    "poster_url": null,
-    "poster_source": null
+    "poster_url": "https://image.tmdb.org/t/p/w500/rnWr6Xr72Lsqf2JH52BdticR3Dc.jpg",
+    "poster_source": "tmdb"
   },
   {
     "id": 50,
@@ -2012,8 +2276,8 @@
     "source_name": "TheWrap",
     "source_url": "https://www.thewrap.com/creative-content/what-to-watch/new-on-netflix-december-2026/",
     "highlight": false,
-    "poster_url": null,
-    "poster_source": null
+    "poster_url": "https://image.tmdb.org/t/p/w500/e7gtd9EmEl6yN8gadikLiLurOyv.jpg",
+    "poster_source": "tmdb"
   },
   {
     "id": 46,
@@ -2028,8 +2292,11 @@
     "source_name": "Don't Lose The Remote",
     "source_url": "https://www.dontlosetheremote.com/new-on-streaming-us-december-2026/",
     "highlight": false,
-    "poster_url": null,
-    "poster_source": null
+    "poster_url": "https://image.tmdb.org/t/p/w500/slKAbvY2CjAIyJFqoLSh1WICzg6.jpg",
+    "poster_source": "tmdb",
+    "rating": 8.3,
+    "rating_count": 692,
+    "rating_source": "TMDB"
   },
   {
     "id": 52,
@@ -2044,8 +2311,8 @@
     "source_name": "TheWrap",
     "source_url": "https://www.thewrap.com/creative-content/what-to-watch/new-on-netflix-december-2026/",
     "highlight": false,
-    "poster_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Circum-Arctic_Map_of_Permafrost_and_Ground_Ice_Conditions.png/330px-Circum-Arctic_Map_of_Permafrost_and_Ground_Ice_Conditions.png",
-    "poster_source": "wikipedia"
+    "poster_url": "https://image.tmdb.org/t/p/w500/fxlJ2rbqyYSDv2dPcMq6pwutwX3.jpg",
+    "poster_source": "tmdb"
   },
   {
     "id": 53,
@@ -2060,8 +2327,8 @@
     "source_name": "TheWrap",
     "source_url": "https://www.thewrap.com/creative-content/what-to-watch/new-on-netflix-december-2026/",
     "highlight": false,
-    "poster_url": null,
-    "poster_source": null
+    "poster_url": "https://image.tmdb.org/t/p/w500/yI2Z70b4vHfQWUFUY3rdZcTxqes.jpg",
+    "poster_source": "tmdb"
   },
   {
     "id": 51,
@@ -2076,8 +2343,8 @@
     "source_name": "TheWrap",
     "source_url": "https://www.thewrap.com/creative-content/what-to-watch/new-on-netflix-december-2026/",
     "highlight": true,
-    "poster_url": null,
-    "poster_source": null
+    "poster_url": "https://image.tmdb.org/t/p/w500/jhYhx8vR2tFf83D8yb9rwpRlpCb.jpg",
+    "poster_source": "tmdb"
   },
   {
     "id": 59,
@@ -2092,8 +2359,11 @@
     "source_name": "When To Stream",
     "source_url": "https://whentostream.com/heres-whats-streaming-on-hulu-in-december-2026/",
     "highlight": false,
-    "poster_url": "https://upload.wikimedia.org/wikipedia/en/6/6a/Just_Play_Dead_poster.jpg",
-    "poster_source": "wikipedia"
+    "poster_url": "https://image.tmdb.org/t/p/w500/e0WaDBrrBAMcq2stAXCR7rXEsiw.jpg",
+    "poster_source": "tmdb",
+    "rating": 5.7,
+    "rating_count": 76,
+    "rating_source": "TMDB"
   },
   {
     "id": 58,
@@ -2108,8 +2378,8 @@
     "source_name": "Vital Thrills",
     "source_url": "https://www.vitalthrills.com/apple-tv-december-2026/",
     "highlight": false,
-    "poster_url": null,
-    "poster_source": null
+    "poster_url": "https://image.tmdb.org/t/p/w500/AiiQODMn4rRUOCrIYEABnKyqbnD.jpg",
+    "poster_source": "tmdb"
   },
   {
     "id": 55,
@@ -2124,8 +2394,8 @@
     "source_name": "Don't Lose The Remote",
     "source_url": "https://www.dontlosetheremote.com/new-on-streaming-us-december-2026/",
     "highlight": false,
-    "poster_url": null,
-    "poster_source": null
+    "poster_url": "https://image.tmdb.org/t/p/w500/63basY5kmrmqYRsgV2K6WToZdnl.jpg",
+    "poster_source": "tmdb"
   },
   {
     "id": 57,
@@ -2140,8 +2410,8 @@
     "source_name": "TV Insider",
     "source_url": "https://www.tvinsider.com/1304375/december-2026-streaming-guide-netflix-hulu-paramount-more/",
     "highlight": false,
-    "poster_url": "https://upload.wikimedia.org/wikipedia/en/4/46/Garfieldand_friends.png",
-    "poster_source": "wikipedia"
+    "poster_url": "https://image.tmdb.org/t/p/w500/5bu2JTptdQDvw4mT3vzHTfV41D2.jpg",
+    "poster_source": "tmdb"
   },
   {
     "id": 60,
@@ -2172,8 +2442,11 @@
     "source_name": "Don't Lose The Remote",
     "source_url": "https://www.dontlosetheremote.com/new-on-streaming-us-december-2026/",
     "highlight": false,
-    "poster_url": null,
-    "poster_source": null
+    "poster_url": "https://image.tmdb.org/t/p/w500/jSIXpveSlJZZjOygvSiWohV3mcc.jpg",
+    "poster_source": "tmdb",
+    "rating": 7.3,
+    "rating_count": 41,
+    "rating_source": "TMDB"
   },
   {
     "id": 54,
@@ -2188,8 +2461,8 @@
     "source_name": "Don't Lose The Remote",
     "source_url": "https://www.dontlosetheremote.com/new-on-streaming-us-december-2026/",
     "highlight": false,
-    "poster_url": "https://upload.wikimedia.org/wikipedia/en/f/f1/Bad_Day_poster.jpg",
-    "poster_source": "wikipedia"
+    "poster_url": "https://image.tmdb.org/t/p/w500/sWtEGYtjxdWnStGDObst0QQK7Ij.jpg",
+    "poster_source": "tmdb"
   },
   {
     "id": 61,
@@ -2204,8 +2477,8 @@
     "source_name": "Peacock",
     "source_url": "https://www.peacocktv.com/blog/what-to-watch-new-on-peacock",
     "highlight": false,
-    "poster_url": null,
-    "poster_source": null
+    "poster_url": "https://image.tmdb.org/t/p/w500/snc1ZpcrS1ZENVNiAbpbWA2HbTN.jpg",
+    "poster_source": "tmdb"
   },
   {
     "id": 62,
@@ -2220,8 +2493,8 @@
     "source_name": "TV Guide",
     "source_url": "https://www.tvguide.com/news/new-on-peacock/",
     "highlight": false,
-    "poster_url": null,
-    "poster_source": null
+    "poster_url": "https://image.tmdb.org/t/p/w500/oyDMjRX1N27TQERoiAOVwLnNfXy.jpg",
+    "poster_source": "tmdb"
   },
   {
     "id": 237,
@@ -2236,8 +2509,8 @@
     "source_name": "HD Report",
     "source_url": "https://hd-report.com/2026/11/29/4k-blu-ray-releases-dec-2026/",
     "highlight": false,
-    "poster_url": null,
-    "poster_source": null
+    "poster_url": "https://image.tmdb.org/t/p/w500/9jGwTCEYaOg3xxnKFaL5ukVexLp.jpg",
+    "poster_source": "tmdb"
   },
   {
     "id": 238,
@@ -2252,8 +2525,11 @@
     "source_name": "Metacritic",
     "source_url": "https://www.metacritic.com/news/dvd-blu-ray-new-and-upcoming-release-calendar/",
     "highlight": false,
-    "poster_url": "https://upload.wikimedia.org/wikipedia/en/3/32/By_Any_Means_poster.jpeg",
-    "poster_source": "wikipedia"
+    "poster_url": "https://image.tmdb.org/t/p/w500/85CvGoeXAcSSWy6So2DRD8ItJAN.jpg",
+    "poster_source": "tmdb",
+    "rating": 6.7,
+    "rating_count": 133,
+    "rating_source": "TMDB"
   },
   {
     "id": 177,
@@ -2268,8 +2544,11 @@
     "source_name": "HD Report / JoBlo",
     "source_url": "https://hd-report.com/2026/11/29/4k-blu-ray-releases-dec-2026/",
     "highlight": false,
-    "poster_url": "https://upload.wikimedia.org/wikipedia/en/e/e6/AI_Poster.jpg",
-    "poster_source": "wikipedia"
+    "poster_url": "https://image.tmdb.org/t/p/w500/wnUAcUrMRGPPZUDroLeZhSjLkuu.jpg",
+    "poster_source": "tmdb",
+    "rating": 7.1,
+    "rating_count": 7025,
+    "rating_source": "TMDB"
   },
   {
     "id": 63,
@@ -2284,8 +2563,11 @@
     "source_name": "Don't Lose The Remote",
     "source_url": "https://www.dontlosetheremote.com/new-on-streaming-us-december-2026/",
     "highlight": false,
-    "poster_url": null,
-    "poster_source": null
+    "poster_url": "https://image.tmdb.org/t/p/w500/5dObN91CjQPUhgQoEMbpmLTtxc8.jpg",
+    "poster_source": "tmdb",
+    "rating": 7.0,
+    "rating_count": 80,
+    "rating_source": "TMDB"
   },
   {
     "id": 158,
@@ -2300,8 +2582,11 @@
     "source_name": "High On Cinema",
     "source_url": "https://highoncinemaa.com/movies/i-play-rocky-digital-blu-ray-dvd-and-streaming-release-date-where-and-when-to-watch-online/58736/",
     "highlight": false,
-    "poster_url": "https://upload.wikimedia.org/wikipedia/en/5/5e/I_Play_Rocky_poster.png",
-    "poster_source": "wikipedia"
+    "poster_url": "https://image.tmdb.org/t/p/w500/gAVfLoxLt1RXDLVmboyISrSDICO.jpg",
+    "poster_source": "tmdb",
+    "rating": 8.4,
+    "rating_count": 104,
+    "rating_source": "TMDB"
   },
   {
     "id": 64,
@@ -2316,8 +2601,8 @@
     "source_name": "Don't Lose The Remote",
     "source_url": "https://www.dontlosetheremote.com/new-on-streaming-us-december-2026/",
     "highlight": false,
-    "poster_url": null,
-    "poster_source": null
+    "poster_url": "https://image.tmdb.org/t/p/w500/rB7gt1YwQ8ebtbMrFIkXPwqk5AK.jpg",
+    "poster_source": "tmdb"
   },
   {
     "id": 180,
@@ -2332,8 +2617,11 @@
     "source_name": "HD Report",
     "source_url": "https://hd-report.com/2026/11/29/4k-blu-ray-releases-dec-2026/",
     "highlight": false,
-    "poster_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/SenseAndSensibilityTitlePage.jpg/330px-SenseAndSensibilityTitlePage.jpg",
-    "poster_source": "wikipedia"
+    "poster_url": "https://image.tmdb.org/t/p/w500/czsyPHosFNbh4PPqXfqWu1aBXnA.jpg",
+    "poster_source": "tmdb",
+    "rating": 7.2,
+    "rating_count": 184,
+    "rating_source": "TMDB"
   },
   {
     "id": 157,
@@ -2348,8 +2636,8 @@
     "source_name": "Scare Value",
     "source_url": "https://scarevalue.com/release/victorian-psycho-vod/",
     "highlight": false,
-    "poster_url": "https://upload.wikimedia.org/wikipedia/en/f/f8/Victorian_Psycho_poster.jpeg",
-    "poster_source": "wikipedia"
+    "poster_url": "https://image.tmdb.org/t/p/w500/9LHVZevgdsdbjJdkFr6bk9EwX7q.jpg",
+    "poster_source": "tmdb"
   },
   {
     "id": 176,
@@ -2364,8 +2652,11 @@
     "source_name": "HD Report / JoBlo",
     "source_url": "https://hd-report.com/2026/11/29/4k-blu-ray-releases-dec-2026/",
     "highlight": false,
-    "poster_url": "https://upload.wikimedia.org/wikipedia/en/9/9a/Spider-Man_Brand_New_Day_poster.jpg",
-    "poster_source": "wikipedia"
+    "poster_url": "https://image.tmdb.org/t/p/w500/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
+    "poster_source": "tmdb",
+    "rating": 8.4,
+    "rating_count": 7239,
+    "rating_source": "TMDB"
   },
   {
     "id": 159,
@@ -2380,8 +2671,8 @@
     "source_name": "When To Stream",
     "source_url": "https://whentostream.com/when-to-streams-december-2026-preview/",
     "highlight": false,
-    "poster_url": null,
-    "poster_source": null
+    "poster_url": "https://image.tmdb.org/t/p/w500/9jGwTCEYaOg3xxnKFaL5ukVexLp.jpg",
+    "poster_source": "tmdb"
   },
   {
     "id": 179,
@@ -2396,8 +2687,11 @@
     "source_name": "HD Report",
     "source_url": "https://hd-report.com/2026/11/29/4k-blu-ray-releases-dec-2026/",
     "highlight": false,
-    "poster_url": "https://upload.wikimedia.org/wikipedia/en/9/95/Train_to_Busan.jpg",
-    "poster_source": "wikipedia"
+    "poster_url": "https://image.tmdb.org/t/p/w500/vNVFt6dtcqnI7hqa6LFBUibuFiw.jpg",
+    "poster_source": "tmdb",
+    "rating": 7.7,
+    "rating_count": 8971,
+    "rating_source": "TMDB"
   },
   {
     "id": 67,
@@ -2412,8 +2706,8 @@
     "source_name": "Don't Lose The Remote",
     "source_url": "https://www.dontlosetheremote.com/new-on-streaming-us-december-2026/",
     "highlight": false,
-    "poster_url": "https://upload.wikimedia.org/wikipedia/en/9/92/Give_Me_Some_Sugah_poster.jpg",
-    "poster_source": "wikipedia"
+    "poster_url": "https://image.tmdb.org/t/p/w500/jCo0WJZtVqAlNfgB4mthc5yGyuy.jpg",
+    "poster_source": "tmdb"
   },
   {
     "id": 65,
@@ -2428,8 +2722,11 @@
     "source_name": "Den of Geek",
     "source_url": "https://www.denofgeek.com/tv/tv-premiere-dates-calendar/",
     "highlight": false,
-    "poster_url": null,
-    "poster_source": null
+    "poster_url": "https://image.tmdb.org/t/p/w500/6Zww0KyC518xni9m12dA3qB392D.jpg",
+    "poster_source": "tmdb",
+    "rating": 7.3,
+    "rating_count": 257,
+    "rating_source": "TMDB"
   },
   {
     "id": 66,
@@ -2444,8 +2741,11 @@
     "source_name": "TheWrap",
     "source_url": "https://www.thewrap.com/creative-content/what-to-watch/new-on-netflix-december-2026/",
     "highlight": false,
-    "poster_url": null,
-    "poster_source": null
+    "poster_url": "https://image.tmdb.org/t/p/w500/hAcICUwR1wuP4PzGaVWlMVhD50l.jpg",
+    "poster_source": "tmdb",
+    "rating": 7.2,
+    "rating_count": 13,
+    "rating_source": "TMDB"
   },
   {
     "id": 69,
@@ -2460,8 +2760,8 @@
     "source_name": "Deniro News",
     "source_url": "https://denironews.com/streaming-in-december-harry-potter-stranger-things-fallout/",
     "highlight": false,
-    "poster_url": "https://upload.wikimedia.org/wikipedia/en/b/b9/Unaccustomed_Earth.jpg",
-    "poster_source": "wikipedia"
+    "poster_url": "https://image.tmdb.org/t/p/w500/woKoBzADQDl6roxcCERAnGLgYf9.jpg",
+    "poster_source": "tmdb"
   },
   {
     "id": 71,
@@ -2476,8 +2776,8 @@
     "source_name": "On Backstage",
     "source_url": "https://www.onbackstage.com/tv/new-on-prime-video-december-2026",
     "highlight": false,
-    "poster_url": null,
-    "poster_source": null
+    "poster_url": "https://image.tmdb.org/t/p/w500/qdWoYn4KOiZNjR4EOHUsNjamzJ0.jpg",
+    "poster_source": "tmdb"
   },
   {
     "id": 70,
@@ -2492,8 +2792,8 @@
     "source_name": "TV Guide",
     "source_url": "https://www.tvguide.com/news/new-on-peacock/",
     "highlight": false,
-    "poster_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Ted_%28film%29_logo.svg/330px-Ted_%28film%29_logo.svg.png",
-    "poster_source": "wikipedia"
+    "poster_url": "https://image.tmdb.org/t/p/w500/196N6Cle1lJCM0JJa3FctcLugex.jpg",
+    "poster_source": "tmdb"
   },
   {
     "id": 68,
@@ -2508,8 +2808,11 @@
     "source_name": "Deniro News",
     "source_url": "https://denironews.com/streaming-in-december-harry-potter-stranger-things-fallout/",
     "highlight": true,
-    "poster_url": null,
-    "poster_source": null
+    "poster_url": "https://image.tmdb.org/t/p/w500/c15BtJxCXMrISLVmysdsnZUPQft.jpg",
+    "poster_source": "tmdb",
+    "rating": 8.1,
+    "rating_count": 3296,
+    "rating_source": "TMDB"
   },
   {
     "id": 78,
@@ -2524,8 +2827,8 @@
     "source_name": "CBR",
     "source_url": "https://www.cbr.com/what-coming-hbo-max-december-2026-full-list/",
     "highlight": false,
-    "poster_url": "https://upload.wikimedia.org/wikipedia/en/0/04/April_X_poster.jpg",
-    "poster_source": "wikipedia"
+    "poster_url": "https://image.tmdb.org/t/p/w500/Aqth7r2pr79YPYj6WPGDs23F4Wb.jpg",
+    "poster_source": "tmdb"
   },
   {
     "id": 77,
@@ -2540,8 +2843,8 @@
     "source_name": "TheWrap",
     "source_url": "https://www.thewrap.com/creative-content/what-to-watch/new-on-netflix-december-2026/",
     "highlight": false,
-    "poster_url": null,
-    "poster_source": null
+    "poster_url": "https://image.tmdb.org/t/p/w500/mI0LygMjn0ke4tZi3kpgJiqaxGW.jpg",
+    "poster_source": "tmdb"
   },
   {
     "id": 75,
@@ -2556,8 +2859,11 @@
     "source_name": "TV Guide",
     "source_url": "https://www.tvguide.com/news/new-on-peacock/",
     "highlight": false,
-    "poster_url": "https://upload.wikimedia.org/wikipedia/en/1/12/Nimrods_poster.jpg",
-    "poster_source": "wikipedia"
+    "poster_url": "https://image.tmdb.org/t/p/w500/4h2WtFCLZPXbydbpi248uqOT9yz.jpg",
+    "poster_source": "tmdb",
+    "rating": 6.5,
+    "rating_count": 25,
+    "rating_source": "TMDB"
   },
   {
     "id": 160,
@@ -2572,8 +2878,8 @@
     "source_name": "JoBlo",
     "source_url": "https://www.joblo.com/killing-castro-trailer/amp/",
     "highlight": false,
-    "poster_url": "https://upload.wikimedia.org/wikipedia/en/f/f6/Killing_Castro_%28film%29_poster.jpg",
-    "poster_source": "wikipedia"
+    "poster_url": "https://image.tmdb.org/t/p/w500/pxiUYMlevGn56mnfPqfADdvo9ab.jpg",
+    "poster_source": "tmdb"
   },
   {
     "id": 73,
@@ -2588,8 +2894,8 @@
     "source_name": "TV Insider",
     "source_url": "https://www.tvinsider.com/1304375/december-2026-streaming-guide-netflix-hulu-paramount-more/",
     "highlight": true,
-    "poster_url": null,
-    "poster_source": null
+    "poster_url": "https://image.tmdb.org/t/p/w500/9wNdTWthGpTZZaOBKlO07pK77pU.jpg",
+    "poster_source": "tmdb"
   },
   {
     "id": 74,
@@ -2604,8 +2910,11 @@
     "source_name": "TV Guide",
     "source_url": "https://www.tvguide.com/news/new-on-hulu/",
     "highlight": false,
-    "poster_url": "https://upload.wikimedia.org/wikipedia/en/2/2c/I_Love_Boosters_poster.jpg",
-    "poster_source": "wikipedia"
+    "poster_url": "https://image.tmdb.org/t/p/w500/4pNKIUFy7tkZiBx0rnSmG9ysRy.jpg",
+    "poster_source": "tmdb",
+    "rating": 6.3,
+    "rating_count": 139,
+    "rating_source": "TMDB"
   },
   {
     "id": 76,
@@ -2620,8 +2929,8 @@
     "source_name": "TheWrap",
     "source_url": "https://www.thewrap.com/creative-content/what-to-watch/new-on-netflix-december-2026/",
     "highlight": false,
-    "poster_url": null,
-    "poster_source": null
+    "poster_url": "https://image.tmdb.org/t/p/w500/oS8DcyFCf0LOP2tsYO3UaGmYYCN.jpg",
+    "poster_source": "tmdb"
   },
   {
     "id": 72,
@@ -2636,8 +2945,8 @@
     "source_name": "Don't Lose The Remote",
     "source_url": "https://www.dontlosetheremote.com/new-on-streaming-us-december-2026/",
     "highlight": false,
-    "poster_url": "https://upload.wikimedia.org/wikipedia/en/1/14/Ray_Gunn_poster.jpg",
-    "poster_source": "wikipedia"
+    "poster_url": "https://image.tmdb.org/t/p/w500/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg",
+    "poster_source": "tmdb"
   },
   {
     "id": 79,
@@ -2652,8 +2961,11 @@
     "source_name": "TheWrap",
     "source_url": "https://www.thewrap.com/creative-content/what-to-watch/new-on-netflix-december-2026/",
     "highlight": false,
-    "poster_url": null,
-    "poster_source": null
+    "poster_url": "https://image.tmdb.org/t/p/w500/9hUh2yK71us4uO3cKeDq9ONu69.jpg",
+    "poster_source": "tmdb",
+    "rating": 6.6,
+    "rating_count": 151,
+    "rating_source": "TMDB"
   },
   {
     "id": 231,
@@ -2668,8 +2980,11 @@
     "source_name": "JoBlo",
     "source_url": "https://www.joblo.com/new-movies/disc/",
     "highlight": false,
-    "poster_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Naturalists_Library_-_Mammalia_-_Volume_III_-_The_Thibetian_Musk.jpg/330px-Naturalists_Library_-_Mammalia_-_Volume_III_-_The_Thibetian_Musk.jpg",
-    "poster_source": "wikipedia"
+    "poster_url": "https://image.tmdb.org/t/p/w500/kTOeFV92c3QHJ3bEkT660P7BcWN.jpg",
+    "poster_source": "tmdb",
+    "rating": 6.7,
+    "rating_count": 47,
+    "rating_source": "TMDB"
   },
   {
     "id": 80,
@@ -2684,8 +2999,11 @@
     "source_name": "On Backstage",
     "source_url": "https://www.onbackstage.com/tv/new-on-hbo-max-december-2026",
     "highlight": false,
-    "poster_url": null,
-    "poster_source": null
+    "poster_url": "https://image.tmdb.org/t/p/w500/eAs7G3yFaULpfwfVdGvPo5HmFJS.jpg",
+    "poster_source": "tmdb",
+    "rating": 5.8,
+    "rating_count": 179,
+    "rating_source": "TMDB"
   },
   {
     "id": 161,
@@ -2700,8 +3018,8 @@
     "source_name": "Movie Insider",
     "source_url": "https://www.movieinsider.com/m24985/jimmy",
     "highlight": false,
-    "poster_url": "https://upload.wikimedia.org/wikipedia/en/e/e0/Jimmy_%282026_film%29_poster.jpg",
-    "poster_source": "wikipedia"
+    "poster_url": "https://image.tmdb.org/t/p/w500/xcMiTqj4kvSnUHhSLZ1WUvI9rzH.jpg",
+    "poster_source": "tmdb"
   },
   {
     "id": 181,
@@ -2716,8 +3034,11 @@
     "source_name": "HD Report",
     "source_url": "https://hd-report.com/2026/11/29/4k-blu-ray-releases-dec-2026/",
     "highlight": false,
-    "poster_url": null,
-    "poster_source": null
+    "poster_url": "https://image.tmdb.org/t/p/w500/jtrhTYB7xSrJxR1vusu99nvnZ1g.jpg",
+    "poster_source": "tmdb",
+    "rating": 7.1,
+    "rating_count": 15,
+    "rating_source": "TMDB"
   },
   {
     "id": 81,
@@ -2732,8 +3053,11 @@
     "source_name": "TheWrap",
     "source_url": "https://www.thewrap.com/creative-content/what-to-watch/new-on-netflix-december-2026/",
     "highlight": true,
-    "poster_url": "https://upload.wikimedia.org/wikipedia/en/a/a2/The_Further_Mis-Adventures_of_Cliff_Booth_poster.jpeg",
-    "poster_source": "wikipedia"
+    "poster_url": "https://image.tmdb.org/t/p/w500/thX8Rs7nfgmPHfCgjoFuRovy49l.jpg",
+    "poster_source": "tmdb",
+    "rating": 7.8,
+    "rating_count": 30,
+    "rating_source": "TMDB"
   },
   {
     "id": 82,
@@ -2748,8 +3072,11 @@
     "source_name": "Cancelled Sci Fi",
     "source_url": "https://www.cancelledscifi.com/2026/11/30/all-of-the-sci-fi-and-fantasy-tv-shows-and-movies-coming-to-streaming-in-december-2026/",
     "highlight": false,
-    "poster_url": null,
-    "poster_source": null
+    "poster_url": "https://image.tmdb.org/t/p/w500/4hT2pA7J7uvdlNZzYIHQzapXCY6.jpg",
+    "poster_source": "tmdb",
+    "rating": 8.2,
+    "rating_count": 70,
+    "rating_source": "TMDB"
   },
   {
     "id": 83,
@@ -2764,8 +3091,11 @@
     "source_name": "TheWrap",
     "source_url": "https://www.thewrap.com/creative-content/what-to-watch/new-on-netflix-december-2026/",
     "highlight": true,
-    "poster_url": null,
-    "poster_source": null
+    "poster_url": "https://image.tmdb.org/t/p/w500/c0bkO416OU7YGdOFktk45H8REgL.jpg",
+    "poster_source": "tmdb",
+    "rating": 7.5,
+    "rating_count": 1618,
+    "rating_source": "TMDB"
   },
   {
     "id": 84,
@@ -2780,8 +3110,8 @@
     "source_name": "Don't Lose The Remote",
     "source_url": "https://www.dontlosetheremote.com/new-on-streaming-us-december-2026/",
     "highlight": true,
-    "poster_url": "https://upload.wikimedia.org/wikipedia/en/6/6b/Harry_Potter_and_the_Philosopher%27s_Stone_Book_Cover.jpg",
-    "poster_source": "wikipedia"
+    "poster_url": "https://image.tmdb.org/t/p/w500/6spxkjxCcog8HR3cLsDVROsjz3h.jpg",
+    "poster_source": "tmdb"
   },
   {
     "id": 85,
@@ -2812,8 +3142,11 @@
     "source_name": "TV Guide",
     "source_url": "https://www.tvguide.com/news/new-on-hulu/",
     "highlight": false,
-    "poster_url": "https://upload.wikimedia.org/wikipedia/en/0/0c/Forbidden_Fruits_poster.jpg",
-    "poster_source": "wikipedia"
+    "poster_url": "https://image.tmdb.org/t/p/w500/nSlKzxvXWOeDC9qZiwkhGuTAKkq.jpg",
+    "poster_source": "tmdb",
+    "rating": 5.7,
+    "rating_count": 121,
+    "rating_source": "TMDB"
   },
   {
     "id": 88,
@@ -2828,8 +3161,11 @@
     "source_name": "TV Guide",
     "source_url": "https://www.tvguide.com/news/new-on-peacock/",
     "highlight": false,
-    "poster_url": "https://upload.wikimedia.org/wikipedia/en/a/a5/Jurassic_World_Rebirth_poster.jpg",
-    "poster_source": "wikipedia"
+    "poster_url": "https://image.tmdb.org/t/p/w500/1RICxzeoNCAO5NpcRMIgg1XT6fm.jpg",
+    "poster_source": "tmdb",
+    "rating": 6.2,
+    "rating_count": 3980,
+    "rating_source": "TMDB"
   },
   {
     "id": 87,
@@ -2844,8 +3180,11 @@
     "source_name": "On Backstage",
     "source_url": "https://www.onbackstage.com/tv/new-on-prime-video-december-2026",
     "highlight": false,
-    "poster_url": null,
-    "poster_source": null
+    "poster_url": "https://image.tmdb.org/t/p/w500/b4D6AVcZoE45c6JAKmdpicU0zCc.jpg",
+    "poster_source": "tmdb",
+    "rating": 7.8,
+    "rating_count": 13,
+    "rating_source": "TMDB"
   },
   {
     "id": 229,
@@ -2860,8 +3199,11 @@
     "source_name": "JoBlo",
     "source_url": "https://www.joblo.com/new-movies/disc/",
     "highlight": false,
-    "poster_url": "https://upload.wikimedia.org/wikipedia/en/d/d2/Other_Mommy_poster.jpg",
-    "poster_source": "wikipedia"
+    "poster_url": "https://image.tmdb.org/t/p/w500/fGRNCssTRrhYZxNzykGGCoMsAVq.jpg",
+    "poster_source": "tmdb",
+    "rating": 6.6,
+    "rating_count": 694,
+    "rating_source": "TMDB"
   },
   {
     "id": 182,
@@ -2876,8 +3218,11 @@
     "source_name": "HD Report / JoBlo",
     "source_url": "https://hd-report.com/2026/11/29/4k-blu-ray-releases-dec-2026/",
     "highlight": false,
-    "poster_url": null,
-    "poster_source": null
+    "poster_url": "https://image.tmdb.org/t/p/w500/gAgWJhUSQWCgtKR8170nMkYlBda.jpg",
+    "poster_source": "tmdb",
+    "rating": 7.5,
+    "rating_count": 2698,
+    "rating_source": "TMDB"
   },
   {
     "id": 90,
@@ -2892,8 +3237,8 @@
     "source_name": "Don't Lose The Remote",
     "source_url": "https://www.dontlosetheremote.com/new-on-streaming-us-december-2026/",
     "highlight": false,
-    "poster_url": null,
-    "poster_source": null
+    "poster_url": "https://image.tmdb.org/t/p/w500/bJiiC6sbazrnlZJNnewOjg1ofQP.jpg",
+    "poster_source": "tmdb"
   },
   {
     "id": 89,
@@ -2908,8 +3253,8 @@
     "source_name": "Don't Lose The Remote",
     "source_url": "https://www.dontlosetheremote.com/new-on-streaming-us-december-2026/",
     "highlight": false,
-    "poster_url": null,
-    "poster_source": null
+    "poster_url": "https://image.tmdb.org/t/p/w500/9wHrltQGEqaKObKTX5FfOMYzoIJ.jpg",
+    "poster_source": "tmdb"
   },
   {
     "id": 91,
@@ -2924,8 +3269,11 @@
     "source_name": "Den of Geek",
     "source_url": "https://www.denofgeek.com/tv/tv-premiere-dates-calendar/",
     "highlight": false,
-    "poster_url": null,
-    "poster_source": null
+    "poster_url": "https://image.tmdb.org/t/p/w500/eoF9hWG40ZtNoQsgEoE47YWJrNs.jpg",
+    "poster_source": "tmdb",
+    "rating": 7.8,
+    "rating_count": 61,
+    "rating_source": "TMDB"
   },
   {
     "id": 92,
@@ -2956,8 +3304,8 @@
     "source_name": "Bloody Disgusting",
     "source_url": "https://bloody-disgusting.com/exclusives/3975730/the-caged-trailer-exclusive/",
     "highlight": false,
-    "poster_url": null,
-    "poster_source": null
+    "poster_url": "https://image.tmdb.org/t/p/w500/dMR5PxdTvyf5YL5IxzYZMzX4M6S.jpg",
+    "poster_source": "tmdb"
   },
   {
     "id": 183,
@@ -2972,8 +3320,11 @@
     "source_name": "Physical Media News",
     "source_url": "https://physicalmedia.news/upcoming/",
     "highlight": false,
-    "poster_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Cymothoa_exigua_parassita_Lithognathus_mormyrus.JPG/330px-Cymothoa_exigua_parassita_Lithognathus_mormyrus.JPG",
-    "poster_source": "wikipedia"
+    "poster_url": "https://image.tmdb.org/t/p/w500/7IiTTgloJzvGI1TAYymCfbfl3vT.jpg",
+    "poster_source": "tmdb",
+    "rating": 8.5,
+    "rating_count": 21824,
+    "rating_source": "TMDB"
   },
   {
     "id": 184,
@@ -2988,8 +3339,11 @@
     "source_name": "Physical Media News",
     "source_url": "https://physicalmedia.news/upcoming/",
     "highlight": false,
-    "poster_url": "https://upload.wikimedia.org/wikipedia/en/6/68/Tony_%282026_film%29_poster.jpg",
-    "poster_source": "wikipedia"
+    "poster_url": "https://image.tmdb.org/t/p/w500/uwZF5guNR5EnXkjIVTk4UPTVGiS.jpg",
+    "poster_source": "tmdb",
+    "rating": 7.3,
+    "rating_count": 252,
+    "rating_source": "TMDB"
   },
   {
     "id": 94,
@@ -3004,8 +3358,8 @@
     "source_name": "AnimeYug",
     "source_url": "https://www.animeyug.com/guides/new-anime-january-2027/",
     "highlight": false,
-    "poster_url": "https://upload.wikimedia.org/wikipedia/en/4/41/Bride_of_the_Barrier_Master_volume_1_cover.jpg",
-    "poster_source": "wikipedia"
+    "poster_url": "https://image.tmdb.org/t/p/w500/gCVGvgih6DijcPwnViVPhoBi9xV.jpg",
+    "poster_source": "tmdb"
   },
   {
     "id": 93,
@@ -3020,8 +3374,8 @@
     "source_name": "BingeSaver",
     "source_url": "https://bingesaver.com/blog/january-2027-streaming-premieres-preview",
     "highlight": false,
-    "poster_url": null,
-    "poster_source": null
+    "poster_url": "https://image.tmdb.org/t/p/w500/sVlwTGXBwm1UqM75CMMDf7MC7ZI.jpg",
+    "poster_source": "tmdb"
   },
   {
     "id": 95,
@@ -3036,8 +3390,8 @@
     "source_name": "BingeSaver",
     "source_url": "https://bingesaver.com/blog/january-2027-streaming-premieres-preview",
     "highlight": false,
-    "poster_url": null,
-    "poster_source": null
+    "poster_url": "https://image.tmdb.org/t/p/w500/gItzF0zia8qMaAqniM6mhPgbbsl.jpg",
+    "poster_source": "tmdb"
   },
   {
     "id": 96,
@@ -3068,8 +3422,11 @@
     "source_name": "Screen-Connections",
     "source_url": "https://screen-connections.com/tag/home-entertainment/",
     "highlight": false,
-    "poster_url": "https://upload.wikimedia.org/wikipedia/en/a/a1/The_Social_Reckoning_poster.jpeg",
-    "poster_source": "wikipedia"
+    "poster_url": "https://image.tmdb.org/t/p/w500/vWbEuI3LuFOGYZIxESLAmwFwtvr.jpg",
+    "poster_source": "tmdb",
+    "rating": 6.9,
+    "rating_count": 228,
+    "rating_source": "TMDB"
   },
   {
     "id": 185,
@@ -3084,8 +3441,11 @@
     "source_name": "SlashFilm",
     "source_url": "https://www.slashfilm.com/2326666/how-watch-whalefall-home/",
     "highlight": false,
-    "poster_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Whalefall_hires.jpg/330px-Whalefall_hires.jpg",
-    "poster_source": "wikipedia"
+    "poster_url": "https://image.tmdb.org/t/p/w500/vjTYUTgh9nO88i6HZ4YPRhiFL05.jpg",
+    "poster_source": "tmdb",
+    "rating": 6.6,
+    "rating_count": 167,
+    "rating_source": "TMDB"
   },
   {
     "id": 98,
@@ -3116,8 +3476,11 @@
     "source_name": "BingeSaver",
     "source_url": "https://bingesaver.com/blog/january-2027-streaming-premieres-preview",
     "highlight": false,
-    "poster_url": null,
-    "poster_source": null
+    "poster_url": "https://image.tmdb.org/t/p/w500/kjcsNeqF52YUQ2rUBGLMHwLkxvR.jpg",
+    "poster_source": "tmdb",
+    "rating": 7.8,
+    "rating_count": 314,
+    "rating_source": "TMDB"
   },
   {
     "id": 97,
@@ -3132,8 +3495,8 @@
     "source_name": "BingeSaver",
     "source_url": "https://bingesaver.com/blog/january-2027-streaming-premieres-preview",
     "highlight": false,
-    "poster_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Jakub_Schikaneder_-_Murder_in_the_House.JPG/330px-Jakub_Schikaneder_-_Murder_in_the_House.JPG",
-    "poster_source": "wikipedia"
+    "poster_url": "https://image.tmdb.org/t/p/w500/qsS3xGLmNAlElDNs2B89QABCgMx.jpg",
+    "poster_source": "tmdb"
   },
   {
     "id": 100,
@@ -3148,8 +3511,11 @@
     "source_name": "BingeSaver",
     "source_url": "https://bingesaver.com/blog/january-2027-streaming-premieres-preview",
     "highlight": false,
-    "poster_url": null,
-    "poster_source": null
+    "poster_url": "https://image.tmdb.org/t/p/w500/ykZ7hlShkdRQaL2aiieXdEMmrLb.jpg",
+    "poster_source": "tmdb",
+    "rating": 7.5,
+    "rating_count": 1780,
+    "rating_source": "TMDB"
   },
   {
     "id": 163,
@@ -3164,8 +3530,8 @@
     "source_name": "ComingSoon",
     "source_url": "https://www.comingsoon.net/movies/trailers/2202591-plucked-trailer-succession-star-gilded-age-dinner-party",
     "highlight": false,
-    "poster_url": "https://upload.wikimedia.org/wikipedia/en/f/fb/La_morte_ha_fatto_l%27uovo.jpg",
-    "poster_source": "wikipedia"
+    "poster_url": "https://image.tmdb.org/t/p/w500/yqhpJ3JXXrycbFSyzEb5FmapcXo.jpg",
+    "poster_source": "tmdb"
   },
   {
     "id": 164,
@@ -3180,8 +3546,8 @@
     "source_name": "Movie Insider",
     "source_url": "https://www.movieinsider.com/m25897/american-dollhouse",
     "highlight": false,
-    "poster_url": "https://upload.wikimedia.org/wikipedia/en/c/c4/American_Dollhouse_poster.jpg",
-    "poster_source": "wikipedia"
+    "poster_url": "https://image.tmdb.org/t/p/w500/atVXkvKZQ6eUOLp3wen6poAnjr5.jpg",
+    "poster_source": "tmdb"
   },
   {
     "id": 122,
@@ -3196,8 +3562,11 @@
     "source_name": "BuzzInTV",
     "source_url": "https://buzzintv.com/shows",
     "highlight": false,
-    "poster_url": "https://thumb.wikimedia.org/wikipedia/en/thumb/d/db/Mayor_of_Kingstown_%282025%29_title_card.jpg/330px-Mayor_of_Kingstown_%282025%29_title_card.jpg",
-    "poster_source": "wikipedia"
+    "poster_url": "https://image.tmdb.org/t/p/w500/6rWIip9MZELAA0SKii5WqsBDCYW.jpg",
+    "poster_source": "tmdb",
+    "rating": 7.9,
+    "rating_count": 717,
+    "rating_source": "TMDB"
   },
   {
     "id": 123,
@@ -3212,8 +3581,11 @@
     "source_name": "BingeSaver",
     "source_url": "https://bingesaver.com/blog/january-2027-streaming-premieres-preview",
     "highlight": false,
-    "poster_url": "https://upload.wikimedia.org/wikipedia/en/9/93/Blue_Eye_Samurai_poster.jpg",
-    "poster_source": "wikipedia"
+    "poster_url": "https://image.tmdb.org/t/p/w500/fXm3JT4WLQVnwukdvghtAblc1wc.jpg",
+    "poster_source": "tmdb",
+    "rating": 8.5,
+    "rating_count": 901,
+    "rating_source": "TMDB"
   },
   {
     "id": 186,
@@ -3228,8 +3600,11 @@
     "source_name": "Bloody Disgusting",
     "source_url": "https://bloody-disgusting.com/movie/3976653/needful-things-stephen-king-4k-blu-ray-release/",
     "highlight": false,
-    "poster_url": "https://upload.wikimedia.org/wikipedia/en/e/e7/NeedfulThingsBookCover.JPG",
-    "poster_source": "wikipedia"
+    "poster_url": "https://image.tmdb.org/t/p/w500/yt7O8vQ0c5gdzmHClgycqEXweP3.jpg",
+    "poster_source": "tmdb",
+    "rating": 6.3,
+    "rating_count": 646,
+    "rating_source": "TMDB"
   },
   {
     "id": 125,
@@ -3244,8 +3619,8 @@
     "source_name": "ScreenRant",
     "source_url": "https://screenrant.com/prime-video-bloodaxe-series-game-of-thrones-replacement-january-2027/",
     "highlight": false,
-    "poster_url": null,
-    "poster_source": null
+    "poster_url": "https://image.tmdb.org/t/p/w500/3dWNyzYFQfuL7pj3OdlSjyOr6yN.jpg",
+    "poster_source": "tmdb"
   },
   {
     "id": 124,
@@ -3260,8 +3635,11 @@
     "source_name": "BingeSaver",
     "source_url": "https://bingesaver.com/blog/january-2027-streaming-premieres-preview",
     "highlight": false,
-    "poster_url": null,
-    "poster_source": null
+    "poster_url": "https://image.tmdb.org/t/p/w500/eiJeWeCAEZAmRppnXHiTWDcCd3Q.jpg",
+    "poster_source": "tmdb",
+    "rating": 7.4,
+    "rating_count": 1376,
+    "rating_source": "TMDB"
   },
   {
     "id": 126,
@@ -3276,8 +3654,11 @@
     "source_name": "Entertainment Weekly",
     "source_url": "https://ew.com/2027-tv-premiere-dates-12277532",
     "highlight": false,
-    "poster_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Ginny_%26_Georgia_title_card.png/330px-Ginny_%26_Georgia_title_card.png",
-    "poster_source": "wikipedia"
+    "poster_url": "https://image.tmdb.org/t/p/w500/vOwunzW4dx3n0J5mH40n9jTRSwY.jpg",
+    "poster_source": "tmdb",
+    "rating": 8.0,
+    "rating_count": 1849,
+    "rating_source": "TMDB"
   },
   {
     "id": 127,
@@ -3292,8 +3673,8 @@
     "source_name": "ScreenRant",
     "source_url": "https://www.threads.com/@failcube/post/Df8kJPZER9B",
     "highlight": false,
-    "poster_url": "https://upload.wikimedia.org/wikipedia/en/4/4b/Neuromancer_%28Book%29.jpg",
-    "poster_source": "wikipedia"
+    "poster_url": "https://image.tmdb.org/t/p/w500/iqgZcf5g0KfyAXqyANNun9k2Asg.jpg",
+    "poster_source": "tmdb"
   },
   {
     "id": 187,
@@ -3308,8 +3689,11 @@
     "source_name": "Physical Media News",
     "source_url": "https://physicalmedia.news/upcoming/",
     "highlight": false,
-    "poster_url": "https://upload.wikimedia.org/wikipedia/en/5/51/Knockedupmp.jpg",
-    "poster_source": "wikipedia"
+    "poster_url": "https://image.tmdb.org/t/p/w500/b4OaXw2MW97VvIiZE0Sbn1NfxSh.jpg",
+    "poster_source": "tmdb",
+    "rating": 6.3,
+    "rating_count": 4509,
+    "rating_source": "TMDB"
   },
   {
     "id": 188,
@@ -3324,8 +3708,11 @@
     "source_name": "Physical Media News",
     "source_url": "https://physicalmedia.news/upcoming/",
     "highlight": false,
-    "poster_url": "https://upload.wikimedia.org/wikipedia/en/e/e5/Deliverance_poster.jpg",
-    "poster_source": "wikipedia"
+    "poster_url": "https://image.tmdb.org/t/p/w500/2TrAzNJlHyNYYSkQf6asg3rs2Xr.jpg",
+    "poster_source": "tmdb",
+    "rating": 7.3,
+    "rating_count": 1922,
+    "rating_source": "TMDB"
   },
   {
     "id": 189,
@@ -3340,8 +3727,11 @@
     "source_name": "Seat42F",
     "source_url": "https://seat42f.com/criterion-collection-february-2027-releases/",
     "highlight": false,
-    "poster_url": "https://upload.wikimedia.org/wikipedia/en/6/65/Malanoche.jpg",
-    "poster_source": "wikipedia"
+    "poster_url": "https://image.tmdb.org/t/p/w500/gAtkeNjk054tEl3jCHtF1wOFCx1.jpg",
+    "poster_source": "tmdb",
+    "rating": 6.1,
+    "rating_count": 123,
+    "rating_source": "TMDB"
   },
   {
     "id": 190,
@@ -3356,8 +3746,11 @@
     "source_name": "Seat42F",
     "source_url": "https://seat42f.com/criterion-collection-february-2027-releases/",
     "highlight": false,
-    "poster_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Monasterio_viejo_de_San_Juan_de_la_Penna.jpg/330px-Monasterio_viejo_de_San_Juan_de_la_Penna.jpg",
-    "poster_source": "wikipedia"
+    "poster_url": "https://image.tmdb.org/t/p/w500/rkCHBDGgc6UW9ETyTWZ0RiEiten.jpg",
+    "poster_source": "tmdb",
+    "rating": 6.6,
+    "rating_count": 84,
+    "rating_source": "TMDB"
   },
   {
     "id": 191,
@@ -3372,8 +3765,11 @@
     "source_name": "Seat42F",
     "source_url": "https://seat42f.com/criterion-collection-february-2027-releases/",
     "highlight": false,
-    "poster_url": "https://upload.wikimedia.org/wikipedia/en/0/00/KungFuHustleHKposter.jpg",
-    "poster_source": "wikipedia"
+    "poster_url": "https://image.tmdb.org/t/p/w500/exbyTbrvRUDKN2mcNEuVor4VFQW.jpg",
+    "poster_source": "tmdb",
+    "rating": 7.5,
+    "rating_count": 3430,
+    "rating_source": "TMDB"
   },
   {
     "id": 194,
@@ -3388,8 +3784,11 @@
     "source_name": "Bloody Disgusting",
     "source_url": "https://bloody-disgusting.com/home-video/3976956/arrow-video-reveals-the-hidden-eyes-of-a-stranger-stephen-kings-cats-eye-and-a-bay-of-blood-in-february-2027-releases/",
     "highlight": false,
-    "poster_url": null,
-    "poster_source": null
+    "poster_url": "https://image.tmdb.org/t/p/w500/pCoFtULUIebq13EU9glcZjfdC1a.jpg",
+    "poster_source": "tmdb",
+    "rating": 6.9,
+    "rating_count": 539,
+    "rating_source": "TMDB"
   },
   {
     "id": 192,
@@ -3404,8 +3803,11 @@
     "source_name": "Bleeding Cool",
     "source_url": "https://bleedingcool.com/movies/blu-ray-on-my-mind-knocked-up-2026-films-arrow-video-wicker/",
     "highlight": false,
-    "poster_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Apples_in_basket_2018_G1.jpg/330px-Apples_in_basket_2018_G1.jpg",
-    "poster_source": "wikipedia"
+    "poster_url": "https://image.tmdb.org/t/p/w500/6FcBZOKvyrLCKGCyBG0ySCR4okt.jpg",
+    "poster_source": "tmdb",
+    "rating": 7.6,
+    "rating_count": 102,
+    "rating_source": "TMDB"
   },
   {
     "id": 193,
@@ -3420,7 +3822,10 @@
     "source_name": "Screen-Connections / When To Stream",
     "source_url": "https://screen-connections.com/2026/11/30/street-fighter-2026-4k-uhd-blu-ray-dvd-digital-details/",
     "highlight": false,
-    "poster_url": "https://upload.wikimedia.org/wikipedia/en/e/e9/Street_Fighter_Logo.png",
-    "poster_source": "wikipedia"
+    "poster_url": "https://image.tmdb.org/t/p/w500/dJPT2Uf12X6aFg8i5N67NTpIZ9t.jpg",
+    "poster_source": "tmdb",
+    "rating": 6.4,
+    "rating_count": 441,
+    "rating_source": "TMDB"
   }
 ]
