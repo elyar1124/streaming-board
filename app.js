@@ -4,7 +4,8 @@
 
 const TYPE_LABEL = { streaming: '流媒体', digital: '数字版', bluray: '蓝光' };
 const TYPE_BADGE_LABEL = { streaming: '流媒体', digital: '数字版 · 购买/租赁', bluray: '蓝光发行' };
-const TYPE_BADGE_COLOR = { streaming: '#16a34a', digital: '#16a34a', bluray: '#2563eb' };
+const TYPE_BADGE_COLOR = { streaming: '#e50914', digital: '#16a34a', bluray: '#2563eb' };
+const PLATFORM_FALLBACK_COLOR = { streaming: '#16a34a', digital: '#16a34a', bluray: '#2563eb' };
 const TYPE_ORDER = ['streaming', 'digital', 'bluray'];
 const KIND_LABEL = { movie: '电影', series: '剧集' };
 const MONTH_LABEL = {
@@ -219,7 +220,7 @@ function card(r, mode) {
   const platBadge = document.createElement('span');
   platBadge.className = 'badge badge-platform';
   const vs = vendorsOf(r);
-  const pc = (vs.length === 1 && vs[0] !== '其他') ? platformColor(r) : (TYPE_BADGE_COLOR[r.release_type] || '#16a34a');
+  const pc = (vs.length === 1 && vs[0] !== '其他') ? platformColor(r) : (PLATFORM_FALLBACK_COLOR[r.release_type] || '#16a34a');
   platBadge.style.color = pc;
   platBadge.style.borderColor = pc;
   platBadge.textContent = r.platform || vs[0];
